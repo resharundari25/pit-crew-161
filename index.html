@@ -199,6 +199,23 @@ input[type=range]{width:100%;accent-color:var(--blue);min-height:30px}
 .podium div{background:#ffffff18;border:1px solid #ffffff2a;border-radius:16px 16px 4px 4px;text-align:center;padding:12px 8px;transform:translateY(20px);opacity:0;transition:.6s cubic-bezier(.2,1.4,.4,1)}
 .won .podium div{transform:none;opacity:1}.won .podium div:nth-child(2){transition-delay:.15s}.won .podium div:nth-child(3){transition-delay:.3s}
 .podium b{display:block;font:800 22px "Plus Jakarta Sans"}.podium small{color:#c6d3f3}
+/* ramadan */
+.deco{position:relative;overflow:hidden}
+.deco::before{content:"";position:absolute;right:-60px;top:-60px;width:420px;height:420px;opacity:.5;pointer-events:none;
+background:radial-gradient(circle at 70% 30%,#fff7df 0,transparent 60%),
+repeating-conic-gradient(from 22.5deg,#f3e3b3 0 12.5%,transparent 0 25%) 0 0/56px 56px;
+-webkit-mask:radial-gradient(circle at 75% 25%,#000 0,transparent 70%);mask:radial-gradient(circle at 75% 25%,#000 0,transparent 70%)}
+.orn{position:absolute;right:24px;top:0;width:min(330px,34%);pointer-events:none;z-index:1}
+.orn svg{width:100%;display:block;overflow:visible}
+.orn .sw{transform-box:view-box;animation:sw 3.2s ease-in-out infinite alternate}
+.orn .sw:nth-child(2n){animation-duration:2.6s;animation-delay:-1s}.orn .sw:nth-child(3n){animation-duration:3.8s;animation-delay:-2s}
+@keyframes sw{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.orn .glow{animation:gl 1.8s ease-in-out infinite alternate}@keyframes gl{from{opacity:.55}to{opacity:1}}
+.deco .head,.deco .tiles,.deco .ey{position:relative;z-index:2}
+@media(min-width:1100px){.deco .head>div:last-child{padding-right:min(26%,300px)}}
+@media(max-width:1099px){.orn{width:180px;right:8px;opacity:.9}.deco .head{padding-top:90px}}
+.rpill{display:inline-flex;align-items:center;gap:8px;background:#fff6dc;color:#8a6410;border:1px solid #f0dca0;border-radius:30px;padding:6px 14px;font:700 13px "Plus Jakarta Sans";margin-top:12px}
+.rpill svg{width:16px;height:16px}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px;position:relative;z-index:2}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -323,8 +340,20 @@ const box=[
 const Q=[24.2,37.0,46.7,53.1],cum=Q.map((v,i)=>Q.slice(0,i+1).reduce((a,b)=>a+b,0));
 
 /* ---------- LAPS ---------- */
+const ORN=`<div class="orn" aria-hidden="true"><svg viewBox="0 0 340 230">
+<defs><mask id="cres"><rect width="340" height="230" fill="#fff"/><circle cx="62" cy="88" r="21" fill="#000"/></mask>
+<pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3f8f47"/><rect width="4" height="8" fill="#6cbf5f"/><rect y="0" width="8" height="3" fill="#2f7a39" opacity=".55"/></pattern>
+<radialGradient id="lamp"><stop offset="0" stop-color="#ffe7a0"/><stop offset="1" stop-color="#f37021"/></radialGradient></defs>
+<g class="sw" style="transform-origin:50px 0"><line x1="50" y1="0" x2="50" y2="66" stroke="#c9a44a" stroke-width="1.5"/><circle cx="50" cy="96" r="26" fill="#e9b949" mask="url(#cres)"/><path d="M80 70 l3 7 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#f2c230"/></g>
+<g class="sw" style="transform-origin:130px 0"><line x1="130" y1="0" x2="130" y2="104" stroke="#c9a44a" stroke-width="1.5"/><rect x="110" y="110" width="40" height="40" transform="rotate(45 130 130)" fill="url(#weave)" stroke="#2f7a39" stroke-width="2.5" rx="3"/><path d="M130 158 q-6 18 -14 26 M130 158 q6 18 14 26" stroke="#f2c230" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g class="sw" style="transform-origin:205px 0"><line x1="205" y1="0" x2="205" y2="48" stroke="#c9a44a" stroke-width="1.5"/><path d="M193 48 h24 l-4 10 h-16z" fill="#c9a44a"/><path d="M189 58 h32 l6 16 v34 l-8 12 h-28 l-8 -12 v-34z" fill="#13245c"/><path d="M196 70 h18 l4 8 v26 l-4 8 h-18 l-4 -8 v-26z" fill="url(#lamp)" class="glow"/><path d="M205 70 v42 M194 90 h22" stroke="#13245c" stroke-width="2"/><path d="M197 120 h16 l-3 8 h-10z" fill="#c9a44a"/><circle cx="205" cy="133" r="3" fill="#c9a44a"/></g>
+<g class="sw" style="transform-origin:272px 0"><line x1="272" y1="0" x2="272" y2="80" stroke="#c9a44a" stroke-width="1.5"/><rect x="258" y="84" width="28" height="28" transform="rotate(45 272 98)" fill="url(#weave)" stroke="#2f7a39" stroke-width="2" rx="2"/><path d="M272 118 q-4 12 -10 18 M272 118 q4 12 10 18" stroke="#d0382f" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+<g class="sw" style="transform-origin:322px 0"><line x1="322" y1="0" x2="322" y2="34" stroke="#c9a44a" stroke-width="1.5"/><path d="M322 34 l5 11 12 2 -9 8 2 12 -10-6 -10 6 2-12 -9-8 12-2z" fill="#e9b949"/></g>
+<circle cx="100" cy="30" r="2" fill="#e9b949" class="glow"/><circle cx="240" cy="22" r="2.5" fill="#e9b949" class="glow"/><circle cx="170" cy="60" r="1.8" fill="#e9b949" class="glow"/>
+</svg></div>`;
+const RP=`<span class="rpill"><svg viewBox="0 0 16 16"><path d="M10 1a7 7 0 1 0 5 11A6 6 0 0 1 10 1z" fill="#e9b949"/></svg>Marhaban ya Ramadan · ±8 Feb 2027 · Lebaran 10–11 Mar</span>`;
 const laps=[
- {pill:'Lap 1 · Januari',c:'#4a9e52',dt:'#eaf4ec',sign:'LAMPU<br>HIJAU',ey:'Lap 1 · Januari 2027 · booster pembuka',t1:'Rp9,2 M diamankan',t2:'sebelum Ramadan.',
+ {pill:'Lap 1 · Januari',deco:1,c:'#4a9e52',dt:'#eaf4ec',sign:'LAMPU<br>HIJAU',ey:'Lap 1 · Januari 2027 · booster pembuka',t1:'Rp9,2 M diamankan',t2:'sebelum Ramadan.',
   lede:'Booster Lebaran mengisi pit box payroll, event CFD 24 Januari mengisi fast track dan mikro niaga. Ini percepatan target Q1, bukan target tambahan.',
   tiles:[['Rp9,2 M','target cair Januari',1],['130','referral · 47 debitur'],['±38%','dari target cair Q1 Rp24,2 M'],['31 Jan','cut-off SPK dan undian']],
   stops:[['4–10','Kick-off','Kunci kuota ready stock dengan dealer, tarik leads payroll, urus izin CFD, MoU mitra','Semua pit box','Kuota unit & daftar leads siap'],
@@ -379,9 +408,9 @@ const laps=[
   watch:['Q4 menanggung 33% target: jangan menumpuk di Desember','Cut-off pencairan sebelum tutup buku harus disepakati BRI Finance sejak Oktober','Belum dipastikan apakah pencairan take over masuk hitungan Rp161 M','Tanggal GJAW 2027 belum diumumkan'],
   src:'Sumber: deck slide 8, 9 dan 13.'}];
 $('#laps').innerHTML=laps.map((L,k)=>`<div class="gap" data-t="${['JANUARI','Q1 · FEB–MAR','Q2 · APR–JUN','Q3 · JUL–SEP','Q4 · OKT–DES'][k]}" data-c="${['#4a9e52,#9db8ff,#f2c230','#2550b0,#f37021,#9db8ff','#f37021,#d0382f,#13245c','#d0382f,#f2c230,#2550b0','#13245c,#4a9e52,#f37021'][k]}"></div>
-<section class="blk" data-pill="${L.pill}" id="lap${k+1}" style="--c:${L.c}"><div class="card">
+<section class="blk" data-pill="${L.pill}" id="lap${k+1}" style="--c:${L.c}"><div class="card${L.deco?' deco':''}">${L.deco?ORN:''}
 <div class="head"><div class="sign" style="--c:${L.c}"><div class="face">${L.sign}</div><div class="post"></div></div>
-<div><p class="ey" style="color:${L.c}">${L.ey}</p><h2 class="two"><span>${L.t1}</span><span style="color:${L.c}">${L.t2}</span></h2><p class="lede">${L.lede}</p></div></div>
+<div><p class="ey" style="color:${L.c}">${L.ey}</p><h2 class="two"><span>${L.t1}</span><span style="color:${L.c}">${L.t2}</span></h2><p class="lede">${L.lede}</p>${L.deco?RP:''}</div></div>
 <div class="tiles">${L.tiles.map(([a,b,f])=>`<div class="tile${f?' fill':''}" style="--tc:${L.c};--t:${L.dt}"><span class="num">${a}</span><small>${b}</small></div>`).join('')}</div>
 <p class="ey" style="color:${L.c}">Yang terjadi di lap ini · klik tiap perhentian</p>
 <div class="stops" style="--c:${L.c}"><div class="rd"></div><ol>${L.stops.map((s,i)=>`<li><button aria-pressed="${i==0}" data-k="${k}" data-i="${i}">${s[0]}</button><span>${s[1]}</span></li>`).join('')}</ol></div>
