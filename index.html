@@ -184,6 +184,21 @@ input[type=range]{width:100%;accent-color:var(--blue);min-height:30px}
 .commit p{color:#c6d3f3;margin:0}
 .open{margin-top:22px;background:#fff;color:var(--ink);border-radius:22px;padding:24px 28px;position:relative}
 .open ul{margin:10px 0 0;padding-left:20px}.open li{margin:6px 0}.open li b{color:var(--or)}
+#party{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+.banner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:22px 0 4px;position:relative}
+.big161{font:800 clamp(64px,11vw,150px)/.9 "Plus Jakarta Sans";letter-spacing:-.05em;background:linear-gradient(90deg,#fff,#ffd37a,#ff9a4d,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%}
+.won .big161{animation:shine 2.4s linear infinite,pop .8s cubic-bezier(.2,1.6,.4,1)}
+@keyframes shine{to{background-position:-200% 0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:none;opacity:1}}
+.flagw{display:flex;gap:10px}
+.flagw i{width:70px;height:48px;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/16px 16px;border-radius:4px;transform-origin:left center;box-shadow:-5px 0 0 #c6d3f3}
+.won .flagw i{animation:wave .6s ease-in-out infinite alternate}.won .flagw i+i{animation-delay:.3s}
+@keyframes wave{from{transform:skewY(-6deg) scaleX(.92)}to{transform:skewY(6deg)}}
+.cele{min-height:46px;border-radius:30px;border:0;background:var(--or);color:#fff;font:800 16px "Plus Jakarta Sans";padding:0 22px;cursor:pointer;box-shadow:0 12px 26px -10px #f37021}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;max-width:520px;margin-top:20px;position:relative}
+.podium div{background:#ffffff18;border:1px solid #ffffff2a;border-radius:16px 16px 4px 4px;text-align:center;padding:12px 8px;transform:translateY(20px);opacity:0;transition:.6s cubic-bezier(.2,1.4,.4,1)}
+.won .podium div{transform:none;opacity:1}.won .podium div:nth-child(2){transition-delay:.15s}.won .podium div:nth-child(3){transition-delay:.3s}
+.podium b{display:block;font:800 22px "Plus Jakarta Sans"}.podium small{color:#c6d3f3}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px;position:relative;z-index:2}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -273,7 +288,11 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 <!-- FINISH -->
 <section class="blk" data-pill="Finish · Rp161 M" id="finis"><div class="card finish">
 <p class="ey">Chequered flag · 31 Desember 2027</p>
+<div class="banner"><div><div class="big161">Rp161 M</div><p style="margin:6px 0 0;color:#c6d3f3;font-weight:600">816 debitur · 2.335 referral · garis finis tercapai</p></div><div class="flagw"><i></i><i></i></div></div>
+<div class="podium"><div style="padding-top:26px"><b>Rp35,4 M</b><small>Payroll fair</small></div><div style="padding-top:48px;background:#f37021;border-color:#f37021"><b>Rp72,5 M</b><small style="color:#fff">Mikro niaga</small></div><div><b>Rp53,1 M</b><small>Fast track</small></div></div>
+<div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-top:30px;position:relative">
 <h2 class="two"><span>Satu tim, satu dashboard,</span><span style="color:#ffb27a">satu garis finis.</span></h2>
+<button class="cele" id="cele">Rayakan lagi</button></div>
 <div class="commit">
 <div><b>BRI</b><p>2.335 referral berkualitas, consent PDP, angsuran autodebet di rekening BRI.</p></div>
 <div><b>BRI Finance</b><p>Kontak ≤24 jam, putus ≤1 hari, cair ≤7 hari kerja, NPF ≤1,5%.</p></div>
@@ -290,6 +309,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 </div></section>
 <div class="gap" style="--gh:160px" data-end="1"></div>
 </main>
+<canvas id="party" aria-hidden="true"></canvas>
 <footer>BRI × BRI Finance · Joint Growth Strategy 2027 · Strictly Confidential · Sumber angka: deck Road to 161 Miliar Ver.1.0, SKB 3 Menteri 2027, IIMS 2027.</footer>
 
 <script>
@@ -517,6 +537,25 @@ $('#gauge').innerHTML=[['≥95%','referral dihubungi ≤24 jam','BRI Finance + R
  document.fonts&&document.fonts.ready.then(build);
  const pg=$('#prog');const prog=()=>{const h=document.documentElement;pg.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'};prog();
 }
+
+/* ---------- PARTY ---------- */
+{const cv=$('#party'),cx=cv.getContext('2d'),fin=$('#finis .finish'),cols=['#2550b0','#f37021','#ffffff','#f2c230','#4a9e52','#d0382f','#9db8ff'];let parts=[],raf=0,done=false;
+ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const size=()=>{cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)};
+ const conf=(x,y,n,spread,up,base=-90)=>{for(let i=0;i<n;i++){const a=(base+(Math.random()-.5)*spread)*Math.PI/180,v=up*(0.6+Math.random()*.7);
+   parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,w:6+Math.random()*7,h:4+Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%cols.length],t:0,life:220+Math.random()*120,k:0})}};
+ const boom=(x,y)=>{const n=60,c=cols[Math.floor(Math.random()*cols.length)];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,v=3+Math.random()*3;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,w:3,h:3,r:0,vr:0,c,t:0,life:70+Math.random()*30,k:1})}};
+ const tick=()=>{cx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(p=>p.t<p.life);
+  for(const p of parts){p.t++;p.vy+=p.k?.05:.12;p.vx*=p.k?.97:.99;p.vy*=p.k?.97:.99;p.x+=p.vx+(p.k?0:Math.sin(p.t/12)*.6);p.y+=p.vy;p.r+=p.vr;
+   cx.globalAlpha=Math.max(0,1-p.t/p.life);cx.fillStyle=p.c;
+   if(p.k){cx.beginPath();cx.arc(p.x,p.y,2.2,0,7);cx.fill()}else{cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.t/8)));cx.restore()}}
+  cx.globalAlpha=1;raf=parts.length?requestAnimationFrame(tick):0};
+ const party=()=>{fin.classList.add('won');if(rm)return;size();const W=innerWidth,H=innerHeight;
+  conf(0,H,110,40,18,-62);conf(W,H,110,40,18,-118);setTimeout(()=>{conf(W*.5,H*.95,120,80,19)},350);
+  [0,500,900,1300,1800,2300].forEach((d,i)=>setTimeout(()=>boom(W*(.2+.6*Math.random()),H*(.15+.3*Math.random())),d));
+  if(!raf)raf=requestAnimationFrame(tick)};
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!done){done=true;party()}}),{threshold:.45});io.observe(fin);
+ $('#cele').addEventListener('click',party);addEventListener('resize',()=>raf&&size());}
 
 /* ---------- PILL ---------- */
 {const pill=$('#pill');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)pill.textContent=e.target.dataset.pill}),{rootMargin:'-40% 0px -55% 0px'});
