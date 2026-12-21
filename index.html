@@ -243,7 +243,13 @@ repeating-conic-gradient(from 22.5deg,#f3e3b3 0 12.5%,transparent 0 25%) 0 0/56p
 .card.th-ramadan{background:linear-gradient(180deg,#fff 55%,#eef1fb)}
 .card.th-lebaran{background:linear-gradient(180deg,#fff 55%,#eef7ee)}
 .card.th-panen{background:linear-gradient(180deg,#fff 55%,#fdf6e3)}.card.th-thr{background:linear-gradient(180deg,#fff 55%,#fdeef3)}
-.card.th-iims{background:linear-gradient(180deg,#fff 55%,#f6f1e4)}.card.th-adha{background:linear-gradient(180deg,#fff 55%,#edf6f2)}
+.card.th-iims{background:linear-gradient(180deg,#fff 55%,#f6f1e4)}
+.card.th-sekolah{background:linear-gradient(180deg,#fff 55%,#eef5fd)}.card.th-ev{background:linear-gradient(180deg,#fff 55%,#e9f8f6)}
+.card.th-merdeka{background:linear-gradient(180deg,#fff 55%,#fdecec)}.card.th-natal{background:linear-gradient(180deg,#fff 55%,#eef6ef)}.card.th-newyear{background:linear-gradient(180deg,#fff 55%,#eceaf8)}
+.scene .fw{transform-box:fill-box;transform-origin:center;animation:fw 1.8s ease-out infinite}
+@keyframes fw{0%{transform:scale(.1);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:scale(1.15);opacity:0}}
+.scene .wave{transform-box:fill-box;transform-origin:0 50%;animation:wv 1.2s ease-in-out infinite alternate}@keyframes wv{from{transform:skewY(-6deg)}to{transform:skewY(6deg) scaleX(.95)}}
+.scene .snow{animation:sn 6s linear infinite}@keyframes sn{from{transform:translateY(-30px)}to{transform:translateY(220px)}}.card.th-adha{background:linear-gradient(180deg,#fff 55%,#edf6f2)}
 .scene .shine{animation:gl 2.2s ease-in-out infinite alternate}
 .scene .walk{animation:drive 16s linear infinite}.scene .walk2{animation:drive 20s linear infinite;animation-delay:-9s}
 .scene .bob{transform-box:fill-box;transform-origin:50% 100%;animation:bob .9s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-3px)}}
@@ -288,6 +294,33 @@ repeating-conic-gradient(from 22.5deg,#f3e3b3 0 12.5%,transparent 0 25%) 0 0/56p
 .offer small{font:800 12px "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--oc)}
 .offer b{display:block;font:800 19px/1.2 "Plus Jakarta Sans";margin:6px 0 8px}
 .offer ul{margin:0;padding-left:18px;font-size:14px;color:var(--mute)}.offer li{margin:3px 0}
+/* promo internal */
+.g3e{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.g4e{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.g4e{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.g3e{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.g4e{grid-template-columns:minmax(0,1fr)}}
+.perk{border-radius:22px;padding:22px;background:var(--soft)}
+.perk.hl{background:linear-gradient(135deg,#2550b0,#13245c);color:#fff}
+.perk .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#fff;color:var(--blue);font:800 20px "Plus Jakarta Sans";margin-bottom:12px}
+.perk.hl .ic{background:#f37021;color:#fff}
+.perk b{display:block;font:800 21px/1.15 "Plus Jakarta Sans";letter-spacing:-.02em}
+.perk p{margin:6px 0 0;font-size:14px;color:var(--mute)}.perk.hl p{color:#d6e0fb}
+.flow4 .st{position:relative;border-radius:20px;background:#fff;border:2px solid var(--line);padding:18px}
+.flow4 .st i{font:800 13px "Plus Jakarta Sans";font-style:normal;color:#fff;background:var(--blue);border-radius:20px;padding:3px 12px}
+.flow4 .st b{display:block;font:800 17px/1.25 "Plus Jakarta Sans";margin:10px 0 4px}
+.flow4 .st p{margin:0;font-size:14px;color:var(--mute)}
+.isim{margin-top:24px;background:var(--soft);border-radius:24px;padding:24px}
+.isim .in4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.isim .in4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.isim label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.isim input{width:100%;min-height:48px;font:16px Inter;padding:8px 14px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink)}
+.isim .out3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+@media(max-width:760px){.isim .out3{grid-template-columns:minmax(0,1fr)}}
+.isim .out3 div{background:#fff;border-radius:18px;padding:16px 18px}
+.isim .out3 div.win{background:var(--green);color:#fff}
+.isim .out3 b{display:block;font:800 28px "Plus Jakarta Sans";letter-spacing:-.03em}
+.isim .out3 small{font-size:13px;color:var(--mute)}.isim .out3 .win small{color:#e7f6e9}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px;position:relative;z-index:2}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -349,6 +382,43 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 <p class="lede">Pilih pit box, lalu jalankan pit stop untuk melihat urutannya dari leads sampai cair.</p></div></div>
 <div class="seg" role="tablist" id="gtabs"></div>
 <div id="gpane"></div>
+</div></section>
+
+<div class="gap" data-t="INTERNAL" data-c="#2550b0,#f37021,#ffffff"></div>
+
+<!-- PROMO INTERNAL -->
+<section class="blk" data-pill="Promo internal · take over" id="internal"><div class="card">
+<div class="head"><div class="sign" style="--c:var(--blue)"><div class="face">PROMO<br>INTER<br>NAL</div><div class="post"></div></div>
+<div><p class="ey">Promo internal · khusus pekerja BRI</p><h2 class="two"><span>Pindahkan cicilan mobil pekerja</span><span style="color:var(--blue)">dengan suku bunga khusus internal.</span></h2>
+<p class="lede">Program take over untuk pekerja BRI yang masih mencicil mobil di bank atau leasing lain. BRI Finance melunasi kredit lama, angsuran baru langsung potong gaji dengan suku bunga khusus internal.</p></div></div>
+<div class="g3e">
+<div class="perk hl"><div class="ic">%</div><b>Suku bunga khusus internal</b><p>Lebih ringan dari bunga reguler. Besaran mengikuti ketentuan program yang ditetapkan.</p></div>
+<div class="perk"><div class="ic">Rp</div><b>Angsuran potong gaji</b><p>Tidak perlu transfer manual ke leasing lain; angsuran langsung dari payroll.</p></div>
+<div class="perk"><div class="ic">✓</div><b>Pelunasan & BPKB diurus</b><p>BRI Finance melunasi kredit lama dan mengurus pengambilan BPKB.</p></div>
+</div>
+<p class="ey" style="margin-top:30px">Alur take over internal</p>
+<div class="g4e flow4">
+<div class="st"><i>1</i><b>Daftar sukarela</b><p>Lewat SDM atau kanal internal, tanpa paksaan.</p></div>
+<div class="st"><i>2</i><b>Cek fasilitas</b><p>Fasilitas pekerja yang sudah ada dan syarat lancar dicek dulu.</p></div>
+<div class="st"><i>3</i><b>Simulasi & setuju</b><p>Sisa pokok, angsuran baru dan tenor disepakati.</p></div>
+<div class="st"><i>4</i><b>Lunas & potong gaji</b><p>Kredit lama dilunasi, BPKB diurus, angsuran mulai potong gaji.</p></div>
+</div>
+<div class="isim"><p class="ey" style="margin-bottom:4px">Simulasi hemat angsuran · bunga flat per tahun</p>
+<p class="mute" style="margin:0 0 14px;font-size:14px">Isi sisa pokok, sisa tenor, bunga lama dan bunga program internal. Angka awal hanya contoh, bukan besaran resmi program.</p>
+<div class="in4">
+<div><label for="ip">Sisa pokok (Rp juta)</label><input id="ip" type="number" min="0" step="1" value="150"></div>
+<div><label for="it">Sisa tenor (bulan)</label><input id="it" type="number" min="1" step="1" value="36"></div>
+<div><label for="ir1">Bunga lama (% flat/thn)</label><input id="ir1" type="number" min="0" step="0.1" value="7.5"></div>
+<div><label for="ir2">Bunga internal (% flat/thn)</label><input id="ir2" type="number" min="0" step="0.1" value="4.5"></div>
+</div>
+<div class="out3"><div><b id="io1"></b><small>angsuran lama per bulan</small></div><div><b id="io2"></b><small>angsuran baru per bulan</small></div><div class="win"><b id="io3"></b><small id="io4"></small></div></div>
+</div>
+<div class="watch"><p class="ey" style="color:var(--red)">Yang harus diperhatikan</p><ul>
+<li>Besaran suku bunga khusus dan syarat kelayakan menunggu ketentuan resmi program</li>
+<li>Cek dulu fasilitas pekerja yang sudah berjalan agar total potongan gaji tetap wajar</li>
+<li>Syarat “lancar ≥12 bulan” di leasing lama masih usulan, cocokkan dengan ketentuan BRI Finance</li>
+<li>Belum dipastikan apakah pencairan take over internal masuk hitungan Rp161 M</li>
+</ul></div>
 </div></section>
 
 <div class="gap" data-t="TELEMETRI" data-c="#f37021,#d0382f,#13245c"></div>
@@ -491,6 +561,50 @@ svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><lin
 <g class="bob" style="animation-delay:-.4s" fill="#2a1a0c"><ellipse cx="900" cy="158" rx="30" ry="15"/><path d="M924 150 q16 -10 22 2 l-4 12 q-8 2 -16 -4z"/><path d="M936 144 q-2 -14 10 -16" stroke="#2a1a0c" stroke-width="3" fill="none"/><path d="M940 164 l2 8" stroke="#2a1a0c" stroke-width="2"/><rect x="880" y="166" width="6" height="22"/><rect x="892" y="166" width="6" height="22"/><rect x="906" y="166" width="6" height="22"/><rect x="916" y="166" width="6" height="22"/></g>
 ${[[480,30],[520,56]].map(([x,l])=>`<g class="lan"><line x1="${x}" y1="0" x2="${x}" y2="${l}" stroke="#f1d58a" stroke-width="1.5"/><path d="M${x-10} ${l+6} h20 l4 10 v20 l-5 7 h-18 l-5 -7 v-20z" fill="#0a3d31" stroke="#f1d58a" stroke-width="1.5"/><path d="M${x-5} ${l+15} h10 v18 h-10z" fill="#ffd77a" class="tw"/></g>`).join('')}
 </svg>`},
+sekolah:{c:'#1e6fd9',dt:'#eef5fd',k:'Tahun ajaran baru 2027/2028 · Juli',t:'Antar-jemput anak ke sekolah.',d:'Keluarga butuh mobil untuk antar-jemput sekolah. Pegawai payroll ditawari mobil keluarga lewat Auto Approve dan take over cicilan ke potong gaji.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0ff"/><stop offset="1" stop-color="#e6f5ff"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#sk)"/><circle cx="560" cy="44" r="26" fill="#ffe27a" class="shine"/>
+<g fill="#fff" opacity=".9"><ellipse cx="660" cy="40" rx="40" ry="12"/><ellipse cx="690" cy="32" rx="26" ry="12"/><ellipse cx="900" cy="56" rx="34" ry="10"/></g>
+<g><rect x="720" y="86" width="250" height="90" fill="#f4f0e6"/><path d="M710 90 L845 46 L980 90z" fill="#d0382f"/><rect x="826" y="120" width="38" height="56" fill="#7a4b2a"/>${[740,780,890,930].map(x=>`<rect x="${x}" y="104" width="26" height="22" fill="#8fd0ff" stroke="#fff" stroke-width="3"/>`).join('')}<rect x="808" y="96" width="74" height="14" rx="3" fill="#1e6fd9"/><text x="845" y="107" font-family="Plus Jakarta Sans" font-weight="800" font-size="10" fill="#fff" text-anchor="middle">SEKOLAH</text></g>
+<line x1="690" y1="176" x2="690" y2="70" stroke="#555" stroke-width="3"/><g class="wave"><rect x="691" y="70" width="34" height="11" fill="#e0262b"/><rect x="691" y="81" width="34" height="11" fill="#fff"/></g>
+<rect x="0" y="176" width="1000" height="34" fill="#9cc56a"/><rect x="0" y="182" width="1000" height="10" fill="#d9c9a3"/>
+${[[560,1],[600,.85],[630,.75],[650,.8]].map(([x,sc],i)=>`<g class="bob" style="animation-delay:-${i*.2}s"><g transform="translate(${x} 182) scale(${sc})" fill="#22324f"><circle cx="0" cy="-58" r="9"/><path d="M-9 -48 h18 l3 26 h-24z" fill="${['#fff','#fff','#fff','#fff'][i]}" stroke="#22324f" stroke-width="2"/><rect x="-9" y="-24" width="18" height="10" fill="${i%2?'#d0382f':'#1e6fd9'}"/><rect x="-7" y="-14" width="5" height="14"/><rect x="2" y="-14" width="5" height="14"/><rect x="-18" y="-46" width="10" height="18" rx="3" fill="${['#f37021','#4a9e52','#f2c230','#d0382f'][i]}"/></g></g>`).join('')}
+</svg>`},
+ev:{c:'#0b8f84',dt:'#e9f8f6',k:'GIIAS · mobil listrik & premium',t:'EV sedang naik daun.',d:'Mobil listrik makin ramai di jalan Indonesia. Paket EV jalur fast track untuk nasabah Prioritas & BOD: test drive, simulasi biaya, keputusan ≤1 hari.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="evb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062b33"/><stop offset="1" stop-color="#0b8f84"/></linearGradient><linearGradient id="evc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9fffb"/><stop offset="1" stop-color="#9ff0e3"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#evb)"/>
+${Array.from({length:9},(_,i)=>`<path d="M${520+i*55} 0 l-40 210" stroke="#5ef2dc" stroke-opacity=".08" stroke-width="16"/>`).join('')}
+<rect x="0" y="176" width="1000" height="34" fill="#041d22"/><path d="M0 178 H1000" stroke="#5ef2dc" stroke-opacity=".5" stroke-width="2"/>
+<g><rect x="900" y="92" width="44" height="84" rx="8" fill="#e9fffb"/><rect x="908" y="102" width="28" height="22" rx="3" fill="#0b8f84"/><path d="M924 106 l-6 9 h6 l-4 8 10 -11 h-6 l4 -6z" fill="#e9fffb" class="tw"/><path d="M922 140 q-20 10 -40 6" stroke="#e9fffb" stroke-width="4" fill="none"/></g>
+<g><path d="M600 168 q4 -22 44 -28 l50 -28 h96 q36 10 58 36 q30 4 34 20z" fill="url(#evc)"/><path d="M700 118 l-34 22 h140 l-22 -22z" fill="#0d3c44"/><path d="M610 152 h40" stroke="#5ef2dc" stroke-width="4" stroke-linecap="round" class="tw"/><path d="M846 150 h30" stroke="#ff5a5a" stroke-width="4" stroke-linecap="round"/><circle cx="668" cy="170" r="17" fill="#0d1b1f" stroke="#9ff0e3" stroke-width="3"/><circle cx="836" cy="170" r="17" fill="#0d1b1f" stroke="#9ff0e3" stroke-width="3"/><path d="M748 128 l-8 12 h8 l-5 10 13 -14 h-8 l5 -8z" fill="#0b8f84"/></g>
+<g class="tw" fill="#5ef2dc"><circle cx="560" cy="60" r="2"/><circle cx="600" cy="30" r="1.6"/><circle cx="860" cy="40" r="2.2"/></g>
+</svg>`},
+merdeka:{c:'#d0202f',dt:'#fdecec',k:'17 Agustus 2027',t:'Dirgahayu Republik Indonesia ke-82!',d:'Merah putih di mana-mana: program dealer bertema kemerdekaan, unit niaga baru untuk sentra usaha dan distribusi.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="md" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8102e"/><stop offset="1" stop-color="#ff5a5f"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#md)"/>
+${[0,1].map(r=>`<path d="M480 ${14+r*40} Q740 ${54+r*40} 1000 ${14+r*40}" stroke="#fff" stroke-width="1.5" fill="none"/>${Array.from({length:12},(_,i)=>{const x=495+i*42,y=14+r*40+Math.sin(i/11*Math.PI)*36;return `<path d="M${x} ${y} l12 0 -6 16z" fill="${i%2?'#fff':'#8b0016'}"/>`}).join('')}`).join('')}
+<line x1="640" y1="200" x2="640" y2="70" stroke="#fff" stroke-width="4"/><g class="wave"><rect x="642" y="70" width="70" height="22" fill="#e0262b" stroke="#fff" stroke-width="1"/><rect x="642" y="92" width="70" height="22" fill="#fff"/></g>
+<g><rect x="840" y="60" width="10" height="150" fill="#7a4b2a"/><circle cx="845" cy="60" r="34" fill="none" stroke="#f2c230" stroke-width="5"/>${[[820,50,'#4a9e52'],[868,46,'#2550b0'],[845,30,'#f2c230'],[826,78,'#f37021'],[866,76,'#fff']].map(([x,y,c])=>`<rect x="${x-7}" y="${y-7}" width="14" height="14" rx="3" fill="${c}" class="tw"/>`).join('')}<g fill="#3a0008" class="bob"><circle cx="845" cy="112" r="7"/><path d="M838 120 h14 l-2 26 h-10z"/></g><g fill="#3a0008"><circle cx="845" cy="160" r="7"/><path d="M836 168 h18 l2 32 h-22z"/></g></g>
+<rect x="0" y="196" width="1000" height="14" fill="#8b0016"/>
+<text x="740" y="190" font-family="Plus Jakarta Sans" font-weight="800" font-size="44" fill="#fff" opacity=".22" text-anchor="middle">82</text>
+</svg>`},
+natal:{c:'#1b7a3a',dt:'#eef6ef',k:'25 Desember 2027',t:'Selamat Natal!',d:'Libur Natal dan cuti bersama: antar unit dijadwalkan sebelum 24 Desember, pencairan dikejar sebelum tutup buku.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="nt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2b4a"/><stop offset="1" stop-color="#1d4f7a"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#nt)"/>
+${Array.from({length:40},(_,i)=>`<circle class="snow" style="animation-delay:-${(i*.37)%6}s;animation-duration:${5+(i%4)}s" cx="${(i*79)%1000}" cy="${-(i*13)%60}" r="${1.5+(i%3)}" fill="#fff" opacity=".85"/>`).join('')}
+<rect x="0" y="180" width="1000" height="30" fill="#e9f1f8"/>
+<g><path d="M760 40 l60 56 h-26 l46 44 h-30 l52 44 h-204 l52 -44 h-30 l46 -44 h-26z" fill="#1b7a3a"/><rect x="750" y="184" width="20" height="10" fill="#6b3e1d"/><path d="M760 24 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1z" fill="#f2c230" class="shine"/>${[[740,90,'#d0382f'],[786,100,'#f2c230'],[722,132,'#2550b0'],[800,140,'#d0382f'],[760,160,'#f2c230'],[704,170,'#fff'],[830,172,'#2550b0'],[770,120,'#fff']].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="6" fill="${c}" class="tw"/>`).join('')}</g>
+${[[640,'#d0382f','#f2c230'],[672,'#2550b0','#fff'],[880,'#f2c230','#d0382f'],[912,'#4a9e52','#fff']].map(([x,c,r])=>`<rect x="${x}" y="164" width="28" height="22" fill="${c}"/><rect x="${x+12}" y="164" width="4" height="22" fill="${r}"/><rect x="${x-2}" y="160" width="32" height="6" fill="${c}" stroke="${r}" stroke-width="1"/>`).join('')}
+<g class="bob" transform="translate(560 0)"><path d="M0 182 l6 -46 q14 -10 28 0 l6 46z" fill="#d0202f"/><rect x="2" y="152" width="36" height="6" fill="#111"/><circle cx="20" cy="124" r="12" fill="#f6d2b0"/><path d="M8 126 q12 24 24 0 q-4 18 -12 20 q-8 -2 -12 -20z" fill="#fff"/><path d="M6 118 q14 -26 30 -4 l-4 6 q-10 -10 -26 -2z" fill="#d0202f"/><circle cx="38" cy="112" r="5" fill="#fff"/><ellipse cx="-8" cy="160" rx="14" ry="20" fill="#8a5a2b"/></g>
+</svg>`},
+newyear:{c:'#5b3fd1',dt:'#eceaf8',k:'31 Desember 2027 · garis finis',t:'Happy New Year 2028!',d:'Rp161 M tercapai, kembang api menyambut 2028. Saatnya evaluasi bersama dan menyiapkan grid start tahun berikutnya.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="ny" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0a24"/><stop offset="1" stop-color="#2a1f6b"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#ny)"/>
+${Array.from({length:30},(_,i)=>`<circle class="tw" cx="${(i*113)%1000}" cy="${(i*41)%150}" r="1.3" fill="#fff"/>`).join('')}
+${[[620,70,'#f2c230',0],[760,50,'#ff5a8a',.5],[900,80,'#5ef2dc',1],[700,120,'#9db8ff',1.2],[860,130,'#f37021',.3],[560,40,'#fff',.9]].map(([x,y,c,d])=>`<g class="fw" style="animation-delay:-${d}s">${Array.from({length:14},(_,k)=>{const a=k/14*Math.PI*2;return `<line x1="${x+Math.cos(a)*8}" y1="${y+Math.sin(a)*8}" x2="${x+Math.cos(a)*40}" y2="${y+Math.sin(a)*40}" stroke="${c}" stroke-width="3" stroke-linecap="round"/><circle cx="${x+Math.cos(a)*46}" cy="${y+Math.sin(a)*46}" r="2.5" fill="${c}"/>`}).join('')}</g>`).join('')}
+<g fill="#06051a"><rect x="520" y="150" width="40" height="60"/><rect x="566" y="130" width="34" height="80"/><rect x="606" y="160" width="50" height="50"/><rect x="664" y="110" width="30" height="100"/><path d="M664 110 l15 -26 15 26z"/><rect x="700" y="146" width="60" height="64"/><rect x="768" y="124" width="36" height="86"/><rect x="812" y="156" width="54" height="54"/><rect x="872" y="136" width="40" height="74"/><rect x="918" y="164" width="82" height="46"/></g>
+<text x="760" y="200" font-family="Plus Jakarta Sans" font-weight="800" font-size="40" fill="#f2c230" text-anchor="middle" class="shine">2028</text>
+</svg>`},
 lebaran:{c:'#1f7a45',dt:'#eef7ee',k:'Selamat Hari Raya Idulfitri 1448 H',t:'Mohon maaf lahir dan batin.',d:'Musim mudik: mobil baru sudah di tangan sebelum pulang kampung. Cuti bersama menggeser SLA, jadi pencairan dijadwalkan sebelum dan sesudah libur.',
 svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f5132"/><stop offset=".65" stop-color="#3f9b5f"/><stop offset="1" stop-color="#f4d58d"/></linearGradient></defs>
 <rect width="1000" height="210" fill="url(#lb)"/><circle cx="760" cy="150" r="60" fill="#ffe39a" opacity=".85"/>
@@ -549,10 +663,10 @@ const laps=[
  {pill:'Lap 4 · Q3 akselerasi',c:'#d0382f',dt:'#fbecea',sign:'Q3<br>AKSE<br>LERASI',ey:'Lap 4 · Juli–September · akselerasi',t1:'Rp46,7 M: lap tercepat',t2:'dan konversi naik ke 35%.',
   lede:'Tahun ajaran baru, GIIAS dan 17 Agustus jadi tiga tikungan cepat. Poin ganda reward pekerja jalan dua bulan penuh.',
   tiles:[['Rp46,7 M','target cair Q3 · 29%',1],['Rp107,9 M','kumulatif akhir September'],['654','referral Q3'],['≥35%','konversi di pit check 30 Sep']],
-  stops:[['Jul','Ajaran baru','Mobil keluarga dan take over cicilan pegawai','Pit box 3','Referral rekan kerja'],
+  stops:[['Jul','Ajaran baru','Mobil keluarga untuk antar-jemput sekolah dan take over cicilan pegawai','Pit box 3','Referral rekan kerja','sekolah'],
    ['Jul–Agu','Poin 2×','Poin ganda reward pekerja','Pit crew referral','Podium Q3'],
-   ['GIIAS','EV & premium','Paket EV fast track, tanggal GIIAS menyusul','Pit box 1','Prewash ulang daftar'],
-   ['17 Agu','Kemerdekaan','Program dealer bertema Agustus; sentra usaha & distribusi','Pit box 2','Unit niaga baru'],
+   ['GIIAS','EV & premium','Paket EV fast track untuk mobil listrik yang sedang ramai di Indonesia; tanggal GIIAS menyusul','Pit box 1','Prewash ulang daftar','ev'],
+   ['17 Agu','HUT RI ke-82','Program dealer bertema Agustus; sentra usaha & distribusi','Pit box 2','Unit niaga baru','merdeka'],
    ['Q3','7 fair','Grand Fair 2, Payroll Day 3, Fair Kawasan 2','Pit box 3','Kuartal fair terbanyak'],
    ['30 Sep','Pit check 3','≥Rp102 M kumulatif dan CR ≥35%','Steering Committee','Bendera Q3']],
   watch:['Tanggal GIIAS 2027 belum diumumkan; kunci undangan begitu jadwal keluar','Leads hijau kedaluwarsa setelah 60 hari, cuci ulang sebelum GIIAS','CR harus naik dari 30% ke 35%: fokus referral yang benar-benar siap beli','7 fair dalam satu kuartal: pastikan unit dan meja BRI Finance cukup'],
@@ -565,7 +679,8 @@ const laps=[
    ['Nov–Des','Poin 2×','Poin ganda reward pekerja dua bulan terakhir','Pit crew referral','Champion tahunan'],
    ['Q4','5 fair','Grand Fair 1, Payroll Day 2, Fair Kawasan 2','Pit box 3','Mobil kedua & second'],
    ['Des','Tutup buku','Bonus akhir tahun; beli sebelum tutup buku','Semua pit box','Cair sebelum cut-off'],
-   ['31 Des','Finis','Rp161 M, 816 debitur','Bersama','Chequered flag']],
+   ['25 Des','Natal','Libur Natal dan cuti bersama; antar unit dijadwalkan sebelum 24 Des','Semua pit box','Unit tiba sebelum libur','natal'],
+   ['31 Des','Finis & Tahun Baru','Rp161 M, 816 debitur; malam pergantian tahun menuju 2028','Bersama','Chequered flag','newyear']],
   watch:['Q4 menanggung 33% target: jangan menumpuk di Desember','Cut-off pencairan sebelum tutup buku harus disepakati BRI Finance sejak Oktober','Belum dipastikan apakah pencairan take over masuk hitungan Rp161 M','Tanggal GJAW 2027 belum diumumkan'],
   src:'Sumber: deck slide 8, 9 dan 13.'}];
 $('#laps').innerHTML=laps.map((L,k)=>`<div class="gap" data-t="${['JANUARI','Q1 · FEB–MAR','Q2 · APR–JUN','Q3 · JUL–SEP','Q4 · OKT–DES'][k]}" data-c="${['#4a9e52,#9db8ff,#f2c230','#2550b0,#f37021,#9db8ff','#f37021,#d0382f,#13245c','#d0382f,#f2c230,#2550b0','#13245c,#4a9e52,#f37021'][k]}"></div>
@@ -582,8 +697,8 @@ ${L.rs?RS:''}${L.pl?PL:''}
 <p class="src">${L.src}</p>
 </div></section>`).join('')+'<div class="gap" data-t="GARASI" data-c="#2550b0,#4a9e52,#f37021"></div>';
 const showStop=(k,i)=>{const s=laps[k].stops[i],th=SCN[s[5]],sc=$('#scn'+k),card=$('#lap'+(k+1)+' .card'),det=$('#det'+k);
- card.classList.remove('th-imlek','th-ramadan','th-lebaran','th-panen','th-thr','th-iims','th-adha');sc.classList.remove('on');
- if(th){card.classList.add('th-'+s[5]);sc.classList.toggle('top',s[5]=='lebaran');sc.innerHTML=th.svg+`<div class="tx"><small>${th.k}</small><b>${th.t}</b><span>${th.d}</span></div>`;void sc.offsetWidth;sc.classList.add('on');det.style.setProperty('--c',th.c);det.style.setProperty('--dt',th.dt)}
+ card.classList.remove('th-imlek','th-ramadan','th-lebaran','th-panen','th-thr','th-iims','th-adha','th-sekolah','th-ev','th-merdeka','th-natal','th-newyear');sc.classList.remove('on');
+ if(th){card.classList.add('th-'+s[5]);sc.classList.toggle('top',['lebaran','sekolah','natal'].includes(s[5]));sc.innerHTML=th.svg+`<div class="tx"><small>${th.k}</small><b>${th.t}</b><span>${th.d}</span></div>`;void sc.offsetWidth;sc.classList.add('on');det.style.setProperty('--c',th.c);det.style.setProperty('--dt',th.dt)}
  else{det.style.setProperty('--c',laps[k].c);det.style.setProperty('--dt',laps[k].dt)}
  $('#det'+k).innerHTML=`<div class="dh"><i>${s[0]}</i><b>${s[1]}</b></div><div class="dc"><small>Yang terjadi</small><b>${s[2]}</b></div><div class="dc"><small>Pit box</small><b>${s[3]}</b></div><div class="dc"><small>Output</small><b>${s[4]}</b></div>`;
  $$(`.stops button[data-k="${k}"]`).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))};
@@ -659,6 +774,13 @@ $$('.gap[data-t]').forEach(g=>{const c=g.dataset.c.split(',');g.innerHTML=`<div 
    tm=setInterval(()=>{const e=performance.now()-t0,k=Math.min(st.length,Math.floor(e/(dur/st.length))+1);st.forEach((s,j)=>s.classList.toggle('lit',j<k));
     ck.textContent=(Math.min(e,dur)/1000).toFixed(1).replace('.',',')+' dtk';if(e>=dur){clearInterval(tm);ck.textContent='2,5 dtk · GO';r.textContent='↻ Ulangi pit stop'}},50)})};
  $$('#gtabs button').forEach(b=>b.addEventListener('click',()=>show(+b.dataset.i)));show(0);}
+
+/* ---------- PROMO INTERNAL ---------- */
+{const rp=x=>'Rp'+Math.round(x).toLocaleString('id-ID');
+ const f=()=>{const P=(parseFloat($('#ip').value)||0)*1e6,t=Math.max(1,parseInt($('#it').value)||1),r1=(parseFloat($('#ir1').value)||0)/100,r2=(parseFloat($('#ir2').value)||0)/100;
+  const a1=(P+P*r1*t/12)/t,a2=(P+P*r2*t/12)/t,d=a1-a2;
+  $('#io1').textContent=rp(a1);$('#io2').textContent=rp(a2);$('#io3').textContent=d>=0?rp(d)+'/bln':'-'+rp(-d)+'/bln';$('#io4').textContent=d>=0?'lebih hemat · total '+rp(d*t)+' sampai lunas':'angsuran baru lebih besar'};
+ ['#ip','#it','#ir1','#ir2'].forEach(x=>$(x).addEventListener('input',f));f();}
 
 /* ---------- TELEMETRI ---------- */
 $('#gauge').innerHTML=[['≥95%','referral dihubungi ≤24 jam','BRI Finance + RM/PRM'],['≤7','hari kerja referral sampai cair (median)','BRI Finance'],['≥35%','konversi referral → cair','Semua pit box'],['≥75%','approval rate berkas lengkap','BRI Finance + jack man'],['≤1,5%','NPF portofolio referral','BRI Finance'],['≥90%','kanca aktif mereferal tiap bulan','Pit crew referral']].map(([a,b,c])=>`<div><span class="num">${a}</span><small>${b}</small><em>Pegang: ${c}</em></div>`).join('');
