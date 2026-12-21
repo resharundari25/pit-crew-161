@@ -268,6 +268,26 @@ repeating-conic-gradient(from 22.5deg,#f3e3b3 0 12.5%,transparent 0 25%) 0 0/56p
 .rs .out div{background:#fff;border-radius:16px;padding:12px 16px}
 .rs .out b{display:block;font:800 26px "Plus Jakarta Sans";letter-spacing:-.02em;color:var(--green)}
 .rs .out small{color:var(--mute);font-size:13px}
+/* pipeline naik kelas */
+.pl{margin-top:28px;background:linear-gradient(135deg,#eaf0fb,#f6f8fe);border:2px solid #cfdaf3;border-radius:26px;padding:26px}
+.pl .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.pl .g3{grid-template-columns:minmax(0,1fr)}}
+.pl .seg3{border-radius:22px;padding:22px;background:#fff;border:2px solid transparent;cursor:pointer;text-align:left;font:inherit;color:inherit;transition:.2s}
+.pl .seg3[aria-pressed=true]{border-color:var(--blue);box-shadow:0 14px 30px -18px #2550b0}
+.pl .seg3 .num{display:block;font:800 clamp(40px,5vw,60px)/1 "Plus Jakarta Sans";letter-spacing:-.04em;color:var(--blue)}
+.pl .seg3 b{font:800 17px "Plus Jakarta Sans";display:block;margin-top:6px}
+.pl .seg3 small{color:var(--mute);font-size:13px}
+.pl .seg3.tot{background:var(--blue);color:#fff}.pl .seg3.tot .num,.pl .seg3.tot small{color:#fff}
+.pl .ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0;align-items:stretch}
+@media(max-width:760px){.pl .ctl{grid-template-columns:minmax(0,1fr)}}
+.pl .ctl>div{background:#fff;border-radius:18px;padding:14px 18px}
+.pl .ctl b{display:block;font:800 26px "Plus Jakarta Sans";letter-spacing:-.02em;color:var(--blue)}
+.pl .ctl small{color:var(--mute);font-size:13px}
+.pl .bar2{height:10px;border-radius:5px;background:#e3e9f6;margin-top:8px;overflow:hidden}.pl .bar2 i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.offer{border-radius:20px;background:#fff;padding:20px;border-top:6px solid var(--oc)}
+.offer small{font:800 12px "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--oc)}
+.offer b{display:block;font:800 19px/1.2 "Plus Jakarta Sans";margin:6px 0 8px}
+.offer ul{margin:0;padding-left:18px;font-size:14px;color:var(--mute)}.offer li{margin:3px 0}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px;position:relative;z-index:2}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -392,6 +412,24 @@ const box=[
 const Q=[24.2,37.0,46.7,53.1],cum=Q.map((v,i)=>Q.slice(0,i+1).reduce((a,b)=>a+b,0));
 
 /* ---------- LAPS ---------- */
+const PL=`<div class="pl"><p class="ey" style="margin-bottom:6px">Pipeline naik kelas · nasabah Mikro & SME lancar</p>
+<p class="mute" style="margin:0 0 16px;font-size:15px">Debitur lancar yang omzetnya sudah mengalir di BRI siap ditawari mobil usaha: naik kelas dengan unit niaga baru, promo take over, atau pre-approval. Klik segmen untuk memilih.</p>
+<div class="g3" id="plseg">
+<button class="seg3" data-v="1394" aria-pressed="false"><span class="num">1.394</span><b>Nasabah SME lancar</b><small>KMK/KI s.d. Rp3 M</small></button>
+<button class="seg3" data-v="978" aria-pressed="false"><span class="num">978</span><b>Nasabah Mikro lancar</b><small>Mantri & unit kerja</small></button>
+<button class="seg3 tot" data-v="2372" aria-pressed="true"><span class="num">2.372</span><b>Total pipeline</b><small>siap jadi referral KKB</small></button>
+</div>
+<div class="ctl">
+<div><label for="plr" style="font-weight:600;font-size:14px">Pipeline yang jadi referral: <span id="plrv"></span></label><input type="range" id="plr" min="5" max="80" step="1" value="30"></div>
+<div><b id="plref"></b><small>referral dari pipeline terpilih</small></div>
+<div><b id="plcov"></b><small>dari target referral pit box 2 (1.135)</small><div class="bar2"><i id="plbar"></i></div></div>
+</div>
+<div class="g3">
+<div class="offer" style="--oc:#2550b0"><small>Naik kelas</small><b>Mobil niaga baru</b><ul><li>Pick-up, blind van, box, light truck</li><li>Lancar 6–12 bln: free provisi & admin</li><li>Lancar &gt;12 bln: + diskon asuransi 35%</li></ul></div>
+<div class="offer" style="--oc:#d0382f"><small>Promo take over</small><b>Satukan cicilan di grup BRI</b><ul><li>Kredit kendaraan usaha dari leasing lain</li><li>Angsuran ikut siklus omzet</li><li>Dihitung bersama plafon KMK/KI</li></ul></div>
+<div class="offer" style="--oc:#4a9e52"><small>Pre-approval</small><b>Limit siap sebelum ditawarkan</b><ul><li>Paket data mutasi 6–12 bln & kolektibilitas</li><li>Pre-scoring BRI Finance dengan consent</li><li>Survei singkat, putus lebih cepat</li></ul></div>
+</div>
+<p class="mute" style="font-size:13px;margin:12px 0 0">Persentase di slider adalah asumsi simulasi, bukan data historis. Jumlah nasabah dari data pipeline Mikro & SME lancar.</p></div>`;
 const RS=`<div class="rs"><div class="hero348"><span class="num">348</span><b>instansi payroll</b><small>Potensi roadshow KKB di area Makassar, sudah berpayroll di BRI</small></div>
 <div><p class="ey" style="color:var(--green);margin-bottom:6px">Potensi roadshow Makassar · geser ritmenya</p>
 <p class="mute" style="margin:0;font-size:15px">Roadshow KKB dibawa langsung ke kantor instansi yang gajinya sudah lewat BRI: limit pegawai bisa dihitung dulu, meja Auto Approve hadir saat minggu gajian.</p>
@@ -486,7 +524,7 @@ const laps=[
    ['1–7 Feb','Antar unit','Cair dan unit diantar sebelum Ramadan (±8 Feb). Telat antar, voucher servis','BRI Finance + dealer','47 debitur cair']],
   watch:['Unit ready stock dikunci di minggu pertama: tanpa inden, atau garansi antar gagal','Izin Pemkot & pengelola kawasan untuk CFD; test drive di luar jalur CFD, riding di arena tertutup','Consent PDP diminta sebelum data nasabah dikirim ke BRI Finance','Memorandum JGI ditandatangani bulan ini; biaya gimmick dibagi dealer, BRI Finance, developer'],
   src:'Sumber: deck slide 10–12 (Booster Lebaran, Event CFD CPI, Kalender booster).'},
- {pill:'Lap 2 · Q1 fondasi',c:'#2550b0',dt:'#eaf0fb',sign:'Q1<br>FONDASI',ey:'Lap 2 · Februari–Maret · fondasi & pilot',t1:'Q1 ditutup di Rp24,2 M',t2:'dengan Lebaran di tengah lap.',
+ {pill:'Lap 2 · Q1 fondasi',pl:1,c:'#2550b0',dt:'#eaf0fb',sign:'Q1<br>FONDASI',ey:'Lap 2 · Februari–Maret · fondasi & pilot',t1:'Q1 ditutup di Rp24,2 M',t2:'dengan Lebaran di tengah lap.',
   lede:'Keputusan beli mobil Lebaran jatuh di Januari–Februari, jadi Q1 paling padat. Prewash pertama, pilot mikro niaga di 2–3 kanca, dan reward pekerja mulai live.',
   tiles:[['Rp24,2 M','target cair Q1 · 15% tahunan',1],['420','referral Q1'],['≥90%','SLA kontak ≤24 jam di pit check'],['≥30%','konversi minimal 31 Mar']],
   stops:[['6 Feb','Imlek','Momentum beli nasabah Prioritas; prewash daftar #1 sudah membawa rekomendasi limit','Pit box 1','Leads hijau siap kontak','imlek'],
@@ -539,7 +577,7 @@ $('#laps').innerHTML=laps.map((L,k)=>`<div class="gap" data-t="${['JANUARI','Q1 
 <div class="stops" style="--c:${L.c}"><div class="rd"></div><ol>${L.stops.map((s,i)=>`<li class="${s[5]?'fest':''}"><button aria-pressed="${i==0}" data-k="${k}" data-i="${i}">${s[0]}</button><span>${s[1]}</span></li>`).join('')}</ol></div>
 <div class="scene" id="scn${k}"></div>
 <div class="detail" id="det${k}" style="--c:${L.c};--dt:${L.dt}"></div>
-${L.rs?RS:''}
+${L.rs?RS:''}${L.pl?PL:''}
 <div class="watch"><p class="ey" style="color:var(--red)">Yang harus diperhatikan</p><ul>${L.watch.map(w=>`<li>${w}</li>`).join('')}</ul></div>
 <p class="src">${L.src}</p>
 </div></section>`).join('')+'<div class="gap" data-t="GARASI" data-c="#2550b0,#4a9e52,#f37021"></div>';
@@ -551,6 +589,11 @@ const showStop=(k,i)=>{const s=laps[k].stops[i],th=SCN[s[5]],sc=$('#scn'+k),card
  $$(`.stops button[data-k="${k}"]`).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))};
 $$('.stops button').forEach(b=>b.addEventListener('click',()=>showStop(+b.dataset.k,+b.dataset.i)));
 laps.forEach((_,k)=>showStop(k,0));
+{let v=2372;const B=$$('#plseg button');
+ const upd=()=>{const r=+$('#plr').value,ref=Math.round(v*r/100),cov=ref/1135*100;
+  $('#plrv').textContent=r+'%';$('#plref').textContent=ref.toLocaleString('id-ID');$('#plcov').textContent=id(cov)+'%';$('#plbar').style.width=Math.min(100,cov)+'%'};
+ B.forEach(b=>b.addEventListener('click',()=>{v=+b.dataset.v;B.forEach(x=>x.setAttribute('aria-pressed',x===b));upd()}));
+ $('#plr').addEventListener('input',upd);upd();}
 {const N=348,dots=$('#rsdots');dots.innerHTML='<i></i>'.repeat(N);const D=[...dots.children],m=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
  const upd=()=>{const w=+$('#rsw').value,wk=Math.ceil(N/w),end=new Date(2027,0,11+wk*7-3),jan=Math.min(N,w*3);
   $('#rswv').textContent=w+' instansi';$('#rsweeks').textContent=wk+' minggu';$('#rsdone').textContent=end.getDate()+' '+m[end.getMonth()]+(end.getFullYear()>2027?' '+end.getFullYear():'');$('#rsjan').textContent=jan;
