@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strategi KKB 2027</title>
+<meta name="claude:search" content="Halaman strategi satu layar bergaya pit stop balap untuk target pencairan kredit kendaraan Rp161 miliar tahun 2027. Pembaca menyalakan lampu start, mengklik donut porsi target, menggeser kalkulator konversi menuju garis finis, menelusuri papan strategi tiga pit box, urutan kerja tiap kru, kalender, reward referral, booster Januari, telemetri mingguan dan simulator bendera pit check. Sampulnya foto mobil balap berwarna biru dengan aksen oranye; isi halaman biru tua dengan aksen oranye, hijau dan biru seperti papan tim balap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#eef3fb,#0b1226);--card:light-dark(#fff,#141d38);--ink:light-dark(#0f1b3d,#e8edf8);--mute:light-dark(#4a5677,#a3aecb);--line:light-dark(#d6deee,#25315a);
+--navy:#0f1b3d;--or:#f37021;--g:#16a34a;--b:#1d4ed8;--r:#c2410c;--y:#d99a00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+h1,h2,h3,.big,.num{font-family:"Barlow Condensed",sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,56px);font-weight:800}
+h2{font-size:clamp(28px,4.2vw,44px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:.4em 0}
+a{color:inherit}
+.w{max-width:1240px;margin:auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section.alt{background:light-dark(#e3ebf8,#0f1730)}
+.lede{color:var(--mute);max-width:70ch;font-size:17px}
+.note{color:var(--mute);font-size:14px;margin-top:14px}
+nav{position:sticky;top:0;z-index:9;background:#00529c;color:#fff;border-bottom:3px solid #f37021}
+nav .w{display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none}
+nav b{flex:none;font:800 20px "Barlow Condensed";margin-right:14px;white-space:nowrap;padding:14px 0}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:10px;white-space:nowrap;border-radius:6px;opacity:.85}
+nav a:hover,nav a.on{background:#ffffff1f;opacity:1}
+.hero{background:linear-gradient(90deg,#00529c 0,#00529cf2 30%,#00529c99 52%,#00529c00 75%),linear-gradient(0deg,#003a70cc 0,#0000 35%),url(cover.jpg) 70% 60%/cover no-repeat,#00529c;color:#fff;padding:72px 0 84px;border:0;min-height:min(78vh,640px);display:flex;align-items:center}
+.hero .w{width:100%}.hero .in{max-width:620px}
+.hero .kpis{max-width:620px}
+@media(max-width:760px){.hero{background:linear-gradient(0deg,#00529c 0,#00529c 52%,#00529c00 72%),url(cover.jpg) 60% 0/auto 62vw no-repeat,#00529c;padding-top:52vw;min-height:0}}
+.tag{display:inline-block;background:var(--or);color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:4px;margin-bottom:16px}
+.hero p{color:#e3ecf8;max-width:62ch;font-size:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin:28px 0}
+.kpis div{border-left:3px solid var(--or);padding:2px 12px}
+.kpis .big{font-size:36px;font-weight:800;display:block}
+.kpis small{color:#e3ecf8}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--or);color:#fff;font:700 16px Barlow;cursor:pointer;text-decoration:none}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.board{display:grid;gap:14px;margin-top:24px}
+.lane{background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--line);text-decoration:none;display:block}
+.lane .hd{display:flex;justify-content:space-between;align-items:center;color:#fff;padding:12px 18px;font:700 22px "Barlow Condensed"}
+.lane .hd small{font:600 13px Barlow}
+.lane .bd{padding:14px 18px}
+.lane .num{font-size:44px;font-weight:800}
+.bar{height:10px;background:light-dark(#e6ebf5,#24305a);border-radius:5px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:5px}
+.pb{display:flex;gap:18px;align-items:flex-start;margin-bottom:22px}
+.chip{flex:none;width:72px;height:80px;border-radius:8px;color:#fff;display:grid;place-items:center;text-align:center;font:800 40px/1 "Barlow Condensed"}
+.chip small{display:block;font:700 10px Barlow;letter-spacing:.04em}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:6px 0 26px}
+.stats .num{font-size:34px;font-weight:800}
+.stats small{display:block;color:var(--mute);font-size:13px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.grid6{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.crew{display:flex;gap:14px}
+.crew svg{flex:none;width:44px;height:44px;border-radius:8px;background:var(--navy)}
+.crew small{color:var(--mute);font-size:13px;font-weight:600}
+.crew b{display:block}
+.crew p{font-size:14px;color:var(--mute);margin:2px 0 0}
+h3.sub{margin:30px 0 12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,128px),1fr));gap:8px;margin-top:12px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;transition:background .25s,color .25s,transform .25s}
+.step em{font-style:normal;font-size:12px;font-weight:700;color:var(--or);display:block}
+.step b{display:block}
+.step span{color:var(--mute);font-size:13px}
+.step.lit{background:var(--navy);color:#fff;transform:translateY(-3px)}
+.step.lit span{color:#c9d3ee}
+.runner{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:26px}
+.runner .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.clock{font:800 26px "Barlow Condensed";min-width:110px}
+.flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:12px}
+.flag{border-radius:8px;padding:12px 14px;color:#fff}
+.flag b{display:block;font:700 19px "Barlow Condensed"}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tabs button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+.scroll{overflow-x:auto}
+.to{background:var(--card);border-left:5px solid var(--or);border-radius:8px;padding:16px 18px;margin-top:26px}
+.to ul,.card ul{margin:8px 0 0;padding-left:20px}
+.to li,.card li{margin:3px 0}
+.qbars div{display:grid;grid-template-columns:42px 1fr 80px;align-items:center;gap:10px;margin:8px 0;font-weight:700}
+.qbars i{display:block;height:22px;background:var(--b);border-radius:4px}
+.qbars span{text-align:right}
+.cal td.m{background:var(--navy);color:#fff;font-size:14px}
+.cal td{font-size:14px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:12px}
+.months div{text-align:center;padding:10px 0;border-radius:6px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:13px}
+.months div.x2{background:var(--or);color:#fff;border-color:var(--or)}
+.pod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;margin-top:12px;text-align:center}
+.pod div{background:var(--navy);color:#fff;border-radius:8px 8px 0 0;padding:12px 6px}
+.pod b{display:block;font:800 20px "Barlow Condensed"}
+.pod small{color:#c9d3ee}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin-top:14px}
+.tl div{border-top:4px solid var(--or);background:var(--card);padding:10px 12px;border-radius:0 0 8px 8px;font-size:14px}
+.tl b{display:block}
+.tl em{font-style:normal;font-weight:700;font-size:13px;color:var(--or)}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:20px}
+.sum .card .num{font-size:40px;font-weight:800}
+.sum .card.hl{background:var(--navy);color:#fff;border-color:var(--navy)}
+.gauge{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.gauge .card .num{font-size:44px;font-weight:800;color:var(--b)}
+.gauge .card small{color:var(--mute);display:block}
+.gauge .card em{font-style:normal;font-size:13px;font-weight:600;color:var(--or)}
+.sim{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;align-items:end}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+input,select{width:100%;min-height:44px;font:16px Barlow;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.res{margin-top:16px;border-radius:10px;padding:18px;color:#fff;background:var(--g);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.res .num{font-size:46px;font-weight:800}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:22px}
+.road .card{border-top:5px solid var(--b)}
+.road .num{font-size:36px;font-weight:800}
+.road .bar i{background:var(--or)}
+.road small{color:var(--mute);display:block}
+.finish{background:repeating-conic-gradient(#0f1b3d 0 25%,#1a2a57 0 50%) 0 0/36px 36px;color:#fff;border:0}
+.finish .card{background:#0f1b3dee;border-color:#2c3c6f;color:#fff}
+.finish .card p{color:#c9d3ee}
+.finish h2{font-size:clamp(32px,5vw,52px)}
+.open li{margin:6px 0}
+.open b{color:var(--or)}
+
+.brand{background:#fff;border-bottom:1px solid #e5e9f2}
+.brand .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:8px}
+.brand img{display:block;height:34px;width:auto}
+.brand img.b131{height:64px}
+@media(max-width:600px){.brand img{height:24px}.brand img.b131{height:48px}}
+#prog{position:absolute;left:0;bottom:-3px;height:3px;background:#fff;width:0}
+nav{position:sticky}
+.lights{display:flex;gap:10px;align-items:center;margin-bottom:18px;flex-wrap:wrap}
+.lights i{width:26px;height:26px;border-radius:50%;background:#0b2f5c;border:3px solid #0a2340;box-shadow:inset 0 2px 4px #0006;transition:background .15s,box-shadow .15s}
+.lights i.on{background:#ef2b2b;box-shadow:0 0 14px #ff3b3b}
+.lights button{min-height:44px;padding:0 12px;border-radius:22px;border:1px solid #ffffff66;background:#ffffff14;color:#fff;font:600 14px Barlow;cursor:pointer}
+.lights span{font:700 18px "Barlow Condensed";letter-spacing:.02em}
+.bwrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:22px;align-items:center;margin-top:24px}
+.bwrap .board{margin:0}
+@media(max-width:820px){.bwrap{grid-template-columns:minmax(0,1fr)}}
+.donut{position:relative;max-width:340px;margin:auto;width:100%}
+.donut svg{width:100%;display:block}
+.donut path{cursor:pointer;transition:opacity .2s,transform .2s;transform-origin:50% 50%}
+.donut path:focus-visible{outline:none;stroke:var(--or);stroke-width:4}
+.donut path.dim{opacity:.3}
+.donut .ctr{position:absolute;inset:24%;display:grid;place-content:center;text-align:center;pointer-events:none}
+.donut .ctr b{font:800 34px/1 "Barlow Condensed"}
+.donut .ctr small{color:var(--mute);font-size:13px}
+.lane.dim{opacity:.45}
+.lane{transition:opacity .2s,transform .2s}.lane:hover{transform:translateY(-2px)}
+.calc{margin-top:28px}
+.calc .rows{display:grid;gap:14px;margin-top:12px}
+.calc .row{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr) 130px;gap:14px;align-items:center;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:760px){.calc .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+input[type=range]{min-height:32px;padding:0;accent-color:var(--or)}
+.calc output{font:800 26px "Barlow Condensed"}
+.track{position:relative;height:30px;background:light-dark(#e6ebf5,#24305a);border-radius:6px;margin-top:18px;overflow:hidden}
+.track i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--b),#00529c);transition:width .3s}
+.track .fin{position:absolute;top:0;bottom:0;width:14px;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/7px 7px;left:calc(var(--f)*1%)}
+.calc .tot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:10px;font-weight:600}
+.calc .tot b{font:800 30px "Barlow Condensed"}
+.qpick{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 0}
+.cal .hi{outline:3px solid var(--or);outline-offset:-3px}
+.cal th[data-q]{cursor:pointer}
+footer{background:var(--navy);color:#c9d3ee;font-size:13px;padding:18px 0}
+</style>
+</head>
+<body>
+<div class="brand"><div class="w"><img src="logo-danantara-bri.png" alt="Danantara Indonesia dan BRI"><img class="b131" src="logo-bri131.png" alt="BRI 131 tahun, Tumbuh Berkelanjutan Memajukan Negeri"></div></div>
+<nav><span id="prog"></span><div class="w"><b>PIT CREW 161</b>
+<a href="#papan">Papan strategi</a><a href="#pb1">Pit box 1</a><a href="#pb2">Pit box 2</a><a href="#pb3">Pit box 3</a><a href="#takeover">Take over</a><a href="#kalender">Kalender</a><a href="#crew">Pit crew referral</a><a href="#januari">Lap Januari</a><a href="#telemetri">Telemetri</a><a href="#pitcheck">Pit check</a><a href="#finis">Finis</a>
+</div></nav>
+
+<header class="hero"><div class="w"><div class="in">
+<div class="lights" aria-live="polite"><i></i><i></i><i></i><i></i><i></i><span id="lmsg">Siap di grid</span><button id="lgo">▶ Start</button></div>
+<span class="tag">BRI × BRI Finance · Strictly Confidential</span>
+<h1>Satu tim pit crew, tiga pit box,<br>Rp161 M di garis finis</h1>
+<p>Mobil masuk pit sudah dengan leads yang dicuci, kru tahu tugasnya, dan keluar pit dengan unit siap antar. Setiap pit box punya kru, urutan kerja, dan stopwatch sendiri.</p>
+<div class="kpis">
+<div><span class="big" data-to="161" data-pre="Rp" data-suf=" M">Rp161 M</span><small>pencairan KKB 2027</small></div>
+<div><span class="big" data-to="2335">2.335</span><small>referral BRI</small></div>
+<div><span class="big" data-to="816">816</span><small>debitur cair</small></div>
+<div><span class="big" data-to="35" data-suf="%">35%</span><small>konversi referral</small></div>
+</div>
+<a class="btn" href="#papan">Masuk pit lane ↓</a>
+</div></div></header>
+
+<section id="papan"><div class="w">
+<h2>Papan strategi: tiga pit box, satu pit lane take over</h2>
+<p class="lede">Penomoran mengikuti urutan prioritas, bukan urutan di deck <i>Road to 161 Miliar</i>. Persen adalah porsi dari target Rp161 M.</p>
+<div class="bwrap"><div class="donut"><svg id="dn" viewBox="0 0 200 200" role="group" aria-label="Porsi target per pit box"></svg><div class="ctr" id="dctr"></div></div><div class="board" id="board"></div></div>
+<p class="note">Klik bagian donut untuk melihat rincian pit box.</p>
+<div class="card calc"><h3>Kalkulator garis finis</h3>
+<p class="note" style="margin-top:4px">Geser jumlah referral dan konversi tiap pit box. Pencairan = referral × konversi × rata-rata pembiayaan. Angka awal sama dengan deck.</p>
+<div class="rows" id="calc"></div>
+<div class="track"><i id="ctrack"></i><span class="fin" id="cfin"></span></div>
+<div class="tot"><span>Total pencairan <b id="ctot"></b></span><span id="cgap"></span></div>
+<button class="btn" id="creset" style="margin-top:12px;background:var(--navy)">↺ Kembali ke angka deck</button>
+</div>
+</div></section>
+
+<!-- PIT BOX 1 -->
+<section id="pb1" class="alt"><div class="w">
+<div class="pb"><div class="chip" style="background:var(--g)"><div><small>PIT BOX</small>1</div></div>
+<div><h2>Fast track: putus ≤1 hari kalau leads sudah dicuci</h2>
+<p class="lede">Nasabah Prioritas, LNP dan BOD Komersial. Setiap nama lolos tiga saringan prewash dan datang membawa rekomendasi limit.</p></div></div>
+<div class="stats"><div><span class="num">Rp53,1 M</span><small>33% target</small></div><div><span class="num">654</span><small>referral</small></div><div><span class="num">242</span><small>debitur · CR 37%</small></div></div>
+<h3>Kru pit box 1</h3><div class="grid4" data-crew="1" style="margin-top:12px"></div>
+<h3 class="sub">Tiga saringan prewash</h3>
+<div class="grid3">
+<div class="card"><span class="num" style="font-size:32px">1</span><b style="display:block">Saringan internal BRI</b><span class="note">Tanpa data keluar dari BRI</span></div>
+<div class="card"><span class="num" style="font-size:32px">2</span><b style="display:block">Consent PDP</b><span class="note">Sebelum data dikirim ke BRI Finance</span></div>
+<div class="card" style="border:2px solid var(--b)"><span class="num" style="font-size:32px">3</span><b style="display:block">Pre-scoring BRI Finance</b><span class="note">≤2 hari kerja setelah consent</span>
+<ul style="font-size:14px"><li>Cek SLIK, daftar hitam internal, kemampuan bayar</li><li>Keluar sebagai bendera hijau, kuning, atau merah</li><li>Rekomendasi limit ikut terkirim ke RM/PRM</li></ul></div>
+</div>
+<div class="flags">
+<div class="flag" style="background:var(--g)"><b>Bendera hijau</b>Limit pre-approved, jalur putus ≤1 hari</div>
+<div class="flag" style="background:var(--y)"><b>Bendera kuning</b>Layak, perlu 1 dokumen tambahan, SLA 2 hari</div>
+<div class="flag" style="background:#b91c1c"><b>Bendera merah</b>Tidak dikontak untuk KKB, catatan ke RM</div>
+</div>
+<div class="runner" data-run="1"></div>
+<p class="note">Target prewash: ≥70% leads hijau, approval leads hijau ≥90%, daftar dicuci ulang tiap bulan, leads hijau kedaluwarsa setelah 60 hari.</p>
+<div class="to"><h3>Take over · pit box 1</h3><b>Pindahkan kredit mobil Prioritas ke BRI Finance</b>
+<ul><li>Kandidat ditandai saat prewash (mutasi ke leasing lain / SLIK)</li><li>Syarat usulan: lancar ≥12 bulan di leasing lama, sisa tenor ≥12 bulan</li><li>Concierge urus pelunasan dan BPKB; angsuran lebih ringan atau tambahan dana</li><li>Unit &gt;4 tahun: upgrade ke unit baru lewat fast track dalam satu transaksi</li><li>Momentum: Q4, bonus akhir tahun dan GJAW</li></ul></div>
+</div></section>
+
+<!-- PIT BOX 2 -->
+<section id="pb2"><div class="w">
+<div class="pb"><div class="chip" style="background:var(--b)"><div><small>PIT BOX</small>2</div></div>
+<div><h2>Mikro niaga: ajukan mobil usaha sekalian di BRI</h2>
+<p class="lede">Debitur KMK/KI Mikro &amp; SME s.d. Rp3 M, lancar ≥6 bulan, bukan restrukturisasi. Unit baru: pick-up, blind van, box, light truck. Arus kas sudah terbukti di rekening BRI, jadi survei cukup singkat.</p></div></div>
+<div class="stats"><div><span class="num">Rp72,5 M</span><small>45% target</small></div><div><span class="num">1.135</span><small>referral</small></div><div><span class="num">382</span><small>debitur · CR 34%</small></div></div>
+<h3>Kru pit box 2</h3><div class="grid4" data-crew="2" style="margin-top:12px"></div>
+<h3 class="sub">Tiga pintu masuk pit</h3>
+<div class="tabs" role="tablist" data-tabs="door"></div><div class="card" id="door"></div>
+<h3 class="sub">Paket penawaran</h3>
+<div class="card scroll"><table><thead><tr><th>Profil</th><th>Benefit</th></tr></thead><tbody>
+<tr><td>Lancar 6–12 bulan</td><td>Free provisi &amp; admin</td></tr>
+<tr><td>Lancar &gt;12 bulan</td><td>Free provisi &amp; admin + diskon asuransi 35%</td></tr>
+<tr><td>Semua</td><td>Bunga sesuai ketentuan; autodebet rekening usaha BRI</td></tr></tbody></table></div>
+<h3 class="sub">Jendela pit stop niaga, ikut siklus omzet</h3>
+<div class="grid3">
+<div class="card"><b>Jan–Feb</b><p class="note" style="margin:4px 0 0">Stok dan distribusi menjelang Ramadan dan Lebaran (10–11 Mar 2027)</p></div>
+<div class="card"><b>Mar–Apr</b><p class="note" style="margin:4px 0 0">Panen raya, angkutan hasil tani di sentra pertanian</p></div>
+<div class="card"><b>Sep–Nov</b><p class="note" style="margin:4px 0 0">Stok Nataru dan program dealer akhir tahun</p></div>
+</div>
+<div class="runner" data-run="2"></div>
+<div class="to"><h3>Take over · pit box 2</h3><b>Satukan kredit kendaraan usaha di grup BRI</b>
+<ul><li>Mantri/RM lihat pembayaran rutin ke leasing lain; tanyakan saat kunjungan perpanjangan</li><li>Syarat usulan: lancar ≥12 bulan di leasing lama, KMK/KI lancar ≥6 bulan</li><li>Tanggal angsuran disamakan dengan siklus omzet; benefit Opsi 1/2 bisa berlaku</li><li>Pintu pengajuan sama dengan KKB baru</li><li>Dihitung bersama plafon KMK/KI agar tidak over-leverage</li></ul></div>
+</div></section>
+
+<!-- PIT BOX 3 -->
+<section id="pb3" class="alt"><div class="w">
+<div class="pb"><div class="chip" style="background:var(--r)"><div><small>PIT BOX</small>3</div></div>
+<div><h2>Payroll auto fair: pit stop datang ke kantor di minggu gajian</h2>
+<p class="lede">Limit setiap pegawai sudah dihitung sebelum mereka datang. Usulan: 24 fair di 2027 menghasilkan ±330 referral, ±116 debitur, ±Rp21,3 M, sekitar 60% target Auto Approve.</p></div></div>
+<div class="stats"><div><span class="num">Rp35,4 M</span><small>22% target</small></div><div><span class="num">546</span><small>referral</small></div><div><span class="num">192</span><small>debitur · CR 35%</small></div></div>
+<h3>Kru pit box 3</h3><div class="grid4" data-crew="3" style="margin-top:12px"></div>
+<h3 class="sub">Pilih kompon: tiga format fair</h3>
+<div class="tabs" role="tablist" data-tabs="fair"></div><div class="card" id="fair"></div>
+<p class="note">Angka per fair adalah asumsi usulan, bukan data historis.</p>
+<div class="grid2" style="margin-top:20px">
+<div class="card"><b>Jumlah fair per kuartal</b><div class="qbars" id="fairq"></div></div>
+<div class="card"><b>Perusahaan yang masuk grid</b><ul><li>Payroll di BRI ≥12 bulan, pegawai tetap kol 1</li><li>Gaji cukup untuk angsuran (usulan take-home pay ≥Rp8 juta)</li><li>HR setuju potong gaji, atau pegawai setuju autodebet</li><li>Terjangkau dealer mitra BRI Finance</li></ul></div>
+</div>
+<h3 class="sub">Enam meja di garasi fair</h3><div class="grid6" id="desks"></div>
+<div class="runner" data-run="3"></div>
+<div class="grid2" style="margin-top:20px">
+<div class="card"><b>Benefit pegawai</b><ul><li>Disetujui hari itu bila dalam limit; potong gaji atau autodebet BRI</li><li>DP ringan dan tenor panjang sesuai program dealer</li><li>Hadiah kolektif bila ≥5 SPK dari satu perusahaan</li><li>Hadiah referral rekan kerja yang cair</li></ul></div>
+<div class="card"><b>Alasan HR mau</b><ul><li>Program kesejahteraan pegawai tanpa biaya perusahaan</li><li>Pegawai tidak perlu izin keluar kantor</li><li>Laporan ringkas tanpa data pribadi untuk program benefit</li></ul></div>
+</div>
+<div class="to"><h3>Take over · pit box 3</h3><b>Pindahkan cicilan mobil pegawai ke potong gaji</b>
+<ul><li>Deteksi dari transfer rutin ke leasing lain di rekening payroll; notifikasi BRImo</li><li>Meja keenam di fair: simulasi sisa pokok, angsuran baru, tenor</li><li>Syarat usulan: pegawai tetap, payroll BRI ≥12 bulan, lancar ≥12 bulan</li><li>Tidak perlu transfer manual; BRI Finance urus pelunasan dan BPKB</li><li>Momentum: pasca-THR (Apr–Mei) dan tahun ajaran baru (Jul)</li></ul></div>
+</div></section>
+
+<!-- TAKE OVER -->
+<section id="takeover"><div class="w">
+<div class="pb"><div class="chip" style="background:var(--or)"><div><small>PIT LANE</small>T/O</div></div>
+<div><h2>Take over leasing: ganti ban dari tim lain ke BRI Finance</h2>
+<p class="lede">Sinyalnya sama di semua pit box: transfer atau autodebet rutin ke perusahaan pembiayaan lain di mutasi rekening BRI. BRI Finance melunasi kredit lama, mengurus BPKB, dan angsuran baru autodebet atau potong gaji di BRI.</p></div></div>
+<div class="grid2">
+<div class="card" style="border-top:5px solid var(--g)"><b>Pit box 1 · Fast track</b><p class="note" style="margin:4px 0 0">Ditandai saat prewash; concierge urus pelunasan; jalur upgrade ke unit baru.</p></div>
+<div class="card" style="border-top:5px solid var(--b)"><b>Pit box 2 · Mikro niaga</b><p class="note" style="margin:4px 0 0">Angsuran ikut siklus omzet; dihitung bersama plafon KMK/KI.</p></div>
+<div class="card" style="border-top:5px solid var(--r)"><b>Pit box 3 · Payroll</b><p class="note" style="margin:4px 0 0">Meja take over di fair; cicilan pindah ke potong gaji.</p></div>
+<div class="card" style="border-top:5px solid var(--or)"><b>Garasi internal · pekerja BRI</b><p class="note" style="margin:4px 0 0">Pindah kredit mobil pekerja dari bank/leasing lain lewat pendaftaran sukarela via SDM; potong gaji. Cek dulu fasilitas pekerja yang sudah ada.</p></div>
+</div>
+<p class="note">Syarat “lancar ≥12 bulan” adalah usulan; perlu dicocokkan dengan ketentuan BRI Finance. Belum dipastikan apakah pencairan take over masuk hitungan Rp161 M.</p>
+</div></section>
+
+<!-- KALENDER -->
+<section id="kalender" class="alt"><div class="w">
+<h2>Kalender balapan 2027: masuk pit saat momentum beli</h2>
+<p class="lede">Kuartal 1 paling padat karena keputusan beli mobil Lebaran jatuh di Januari–Februari.</p>
+<div class="qpick tabs" id="qpick"></div><div class="card scroll" style="margin-top:10px"><table class="cal"><thead><tr><th></th><th data-q="0">Q1 · Jan–Mar</th><th data-q="1">Q2 · Apr–Jun</th><th data-q="2">Q3 · Jul–Sep</th><th data-q="3">Q4 · Okt–Des</th></tr></thead><tbody id="cal"></tbody></table></div>
+<h3 class="sub">Target cair per kuartal</h3>
+<div class="card qbars" id="qcair"></div>
+<p class="note">Libur dari SKB 3 Menteri 2027; IIMS 29 Apr–9 Mei 2027 dari Carmudi. Tanggal GIIAS dan GJAW 2027 belum diumumkan. Target kuartal dari deck <i>Road to 161 Miliar</i>.</p>
+</div></section>
+
+<!-- NEW: PIT CREW REFERRAL -->
+<section id="crew"><div class="w">
+<h2>Pit crew referral: ±470 referral dari pekerja BRI, reward saat cair</h2>
+<p class="lede">Sekitar 20% dari 2.335 referral datang dari pekerja BRI di luar RM/PRM pemegang leads. Reward hanya dihitung dari debitur yang cair, jadi kru mengejar referral yang benar-benar jalan, bukan sekadar nama.</p>
+<div class="grid3" style="margin-top:20px" id="roles"></div>
+<div class="grid2" style="margin-top:20px">
+<div class="card"><b>Poin ganda mengikuti puncak kalender</b>
+<div class="months" id="months"></div>
+<p class="note">Maret (Lebaran), Juli–Agustus (tahun ajaran baru, GIIAS, 17 Agustus), November–Desember (GJAW, bonus akhir tahun, Nataru). Event CFD 24 Januari juga memberi poin 2× untuk pekerja yang membawa nasabah.</p></div>
+<div class="card"><b>Podium penghargaan</b>
+<div class="pod"><div style="padding-top:22px"><b>Podium</b><small>kuartalan</small></div><div style="padding-top:40px;background:var(--or)"><b>Champion</b><small style="color:#fff">tahunan</small></div><div><b>Pole Position</b><small>bulanan</small></div></div>
+<p class="note">Nominal reward mengikuti ketentuan SDM. Papan peringkat dibaca di performance dialogue bulanan.</p></div>
+</div>
+</div></section>
+
+<!-- NEW: LAP JANUARI -->
+<section id="januari" class="alt"><div class="w">
+<h2>Lap pembuka Januari: ±38% target cair Q1 diamankan sebelum Ramadan</h2>
+<p class="lede">Dua booster jalan bersamaan di bulan pertama. Booster Lebaran mengisi pit box 3, event CFD mengisi pit box 1 dan 2. Ini percepatan target Q1 (420 referral), bukan target tambahan; biaya gimmick dibagi dealer, BRI Finance dan developer.</p>
+<div class="sum">
+<div class="card" style="border-top:5px solid var(--r)"><small>Booster Lebaran · pit box 3</small><span class="num" style="display:block">Rp4,6 M</span>70 referral · 25 debitur<br><span class="note">±64% referral Auto Approve Q1</span></div>
+<div class="card" style="border-top:5px solid var(--g)"><small>Event CFD CPI · pit box 1 &amp; 2</small><span class="num" style="display:block">Rp4,6 M</span>60 referral · 22 debitur<br><span class="note">35 Fast Track, 25 Niaga Lancar</span></div>
+<div class="card hl"><small>Total momentum Januari</small><span class="num" style="display:block">Rp9,2 M</span>130 referral · 47 debitur<br><small>±38% dari target cair Q1 Rp24,2 M</small></div>
+</div>
+<h3 class="sub">Kalender booster</h3><div class="tl" id="jantl"></div>
+<div class="grid2" style="margin-top:24px">
+<div class="card"><h3>Booster Lebaran: mobil baru siap mudik</h3>
+<p class="note">Pegawai instansi &amp; perusahaan payroll mitra BRI. Unit ready stock dikunci dengan dealer mitra, tanpa inden, diantar sebelum Ramadan (±8 Feb). Jalur Auto Approve: limit dari gaji, disetujui hari itu, potong gaji.</p>
+<ul><li><b>Payroll Day</b>: unit hadir di kantor, meja Auto Approve saat gajian</li><li><b>Paket Siap Mudik</b>: BRIZZI e-toll, kit darurat, cek gratis H-14</li><li><b>Kolektif instansi</b>: hadiah kolektif ≥5 SPK dari satu instansi</li><li><b>Garansi antar</b>: telat antar sebelum Ramadan, voucher servis</li></ul></div>
+<div class="card"><h3>Minggu, 24 Januari · CFD kawasan CPI</h3>
+<p class="note">Safety Riding Motor Besar &amp; Pameran Mobil, 06.00–10.00. Target ≥300 data pengunjung.</p>
+<div class="tabs" role="tablist" data-tabs="zone"></div><div id="zone" style="font-size:15px"></div>
+<p class="note">Booster berlaku sampai H+7 (31 Jan): approval di tempat, Putar Roda Pit Stop tiap SPK, bonus SPK di lokasi, paket Rumah + Mobil, referral ganda, undian grand prize. Syarat: izin Pemkot &amp; pengelola kawasan; unit dan test drive di luar jalur CFD, sesi riding di arena tertutup.</p></div>
+</div>
+</div></section>
+
+<!-- NEW: TELEMETRI -->
+<section id="telemetri"><div class="w">
+<h2>Telemetri: enam angka dibaca setiap minggu</h2>
+<p class="lede">Ritme: huddle harian · JGI review mingguan · performance dialogue bulanan · pit check kuartalan di Steering Committee. Setiap indikator punya kru yang memegangnya.</p>
+<div class="gauge" id="gauge"></div>
+<div class="flags" style="margin-top:18px">
+<div class="flag" style="background:var(--g)"><b>On track</b>≥100% target</div>
+<div class="flag" style="background:var(--y)"><b>Waspada</b>85–99% target</div>
+<div class="flag" style="background:#b91c1c"><b>Pit stop wajib</b>&lt;85% target atau NPF &gt;1,5%</div>
+</div>
+<h3 class="sub">Simulator bendera</h3>
+<div class="card">
+<div class="sim">
+<div><label for="sbox">Pit box</label><select id="sbox"></select></div>
+<div><label for="sq">Sampai akhir kuartal</label><select id="sq"><option value="0">Q1 · 31 Mar</option><option value="1">Q2 · 30 Jun</option><option value="2">Q3 · 30 Sep</option><option value="3">Q4 · 31 Des</option></select></div>
+<div><label for="sreal">Realisasi cair kumulatif (Rp M)</label><input id="sreal" type="number" step="0.1" min="0" value="22"></div>
+<div><label for="snpf">NPF portofolio referral (%)</label><input id="snpf" type="number" step="0.1" min="0" value="1.2"></div>
+</div>
+<div class="res" id="sres"></div>
+<p class="note">Target kumulatif per pit box dihitung dari porsi pit box × target kuartal deck. Angka awal di kolom hanya contoh.</p>
+</div>
+</div></section>
+
+<!-- NEW: PIT CHECK -->
+<section id="pitcheck" class="alt"><div class="w">
+<h2>Pit check: empat titik periksa menuju Rp161 M</h2>
+<p class="lede">Setiap akhir kuartal Steering Committee memeriksa angka kumulatif dan satu syarat kualitas. Mobil yang gagal pit check masuk pit stop wajib bulan berikutnya.</p>
+<div class="road" id="road"></div>
+</div></section>
+
+<!-- NEW: FINISH -->
+<section id="finis" class="finish"><div class="w">
+<h2>Chequered flag: satu tim, satu dashboard, satu garis finis</h2>
+<div class="grid3" style="margin-top:22px">
+<div class="card"><h3>BRI</h3><p>2.335 referral berkualitas, consent PDP, angsuran autodebet di rekening BRI.</p></div>
+<div class="card"><h3>BRI Finance</h3><p>Kontak ≤24 jam, putus ≤1 hari, cair ≤7 hari kerja, NPF ≤1,5%.</p></div>
+<div class="card"><h3>Bersama</h3><p>Memorandum JGI ditandatangani Januari 2027, review setiap minggu.</p></div>
+</div>
+<div class="card open" style="margin-top:18px"><h3>Sebelum lampu start: yang masih perlu dipastikan</h3>
+<ul>
+<li><b>BRI Finance</b> · syarat take over “lancar ≥12 bulan” dicocokkan dengan ketentuan</li>
+<li><b>Steering Committee</b> · apakah pencairan take over masuk hitungan Rp161 M</li>
+<li><b>RM payroll</b> · angka per fair (25 referral · 9 debitur untuk Grand Fair) divalidasi setelah fair pertama</li>
+<li><b>SDM</b> · nominal reward Pole Position, Podium, Champion</li>
+<li><b>Kanwil</b> · izin Pemkot dan pengelola kawasan untuk CFD 24 Januari</li>
+<li><b>Tim event</b> · tanggal GIIAS dan GJAW 2027 setelah diumumkan</li>
+</ul></div>
+</div></section>
+
+<footer><div class="w">BRI × BRI Finance · Joint Growth Strategy 2027 · Strictly Confidential · sumber angka: deck <i>Road to 161 Miliar</i> Ver.1.0</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const box=[
+ {n:1,name:'Fast track',c:'var(--g)',p:33,rp:53.1,ref:654,deb:242,cr:37,avg:219,txt:'Prioritas, LNP & BOD · leads prewashed'},
+ {n:2,name:'Mikro niaga',c:'var(--b)',p:45,rp:72.5,ref:1135,deb:382,cr:34,avg:190,txt:'KMK/KI s.d. Rp3 M · ajukan sekalian di BRI'},
+ {n:3,name:'Payroll fair',c:'var(--r)',p:22,rp:35.4,ref:546,deb:192,cr:35,avg:184,txt:'Perusahaan payroll BRI · auto fair'}];
+const id=x=>x.toLocaleString('id-ID',{maximumFractionDigits:1});
+$('#board').innerHTML=box.map(b=>`<a class="lane" data-n="${b.n}" href="#pb${b.n}"><div class="hd" style="background:${b.c}">${b.name}<small>Pit box ${b.n}</small></div><div class="bd"><span class="num">${b.p}%</span><div><b>Rp${id(b.rp)} M · ${id(b.ref)} referral</b></div><div class="note" style="margin:0">${b.txt}</div><div class="bar"><i style="width:${b.p/45*100}%;background:${b.c}"></i></div></div></a>`).join('');
+
+const ico={
+ jack:'<path d="M22 12 L12 32 H32 Z" fill="#ea6a1f"/><rect x="10" y="32" width="24" height="3" fill="#fff"/>',
+ lolli:'<circle cx="22" cy="16" r="8" fill="#dc2626"/><rect x="21" y="23" width="2" height="14" fill="#fff"/>',
+ gun:'<rect x="8" y="18" width="20" height="9" rx="2" fill="#facc15"/><rect x="26" y="20" width="10" height="4" fill="#fff"/><rect x="12" y="26" width="5" height="9" fill="#facc15"/>',
+ tyre:'<circle cx="22" cy="22" r="12" fill="#111" stroke="#fff" stroke-width="3"/><circle cx="22" cy="22" r="4" fill="#16a34a"/>'};
+const crew={
+ 1:[['jack','Jack man','Tim data/CRM BRI','Mengangkat daftar segmen dan saringan internal tiap awal bulan'],['lolli','Lollipop','RM / PRM','Minta consent PDP, kontak pertama ≤24 jam'],['gun','Wheel gun','BRI Finance','Pre-scoring, keputusan ≤1 hari, cair saat unit diantar'],['tyre','Tyre carrier','Dealer mitra','Test drive, jemput berkas, antar unit']],
+ 2:[['lolli','Lollipop','Mantri / RM','Buka obrolan kendaraan saat kunjungan perpanjangan atau suplesi'],['jack','Jack man','Tim data BRI','Paket data: mutasi 6–12 bulan, kolektibilitas, profil usaha'],['gun','Wheel gun','BRI Finance','Survei singkat memakai data rekening BRI'],['tyre','Tyre carrier','Dealer niaga','Unit demo pick-up, blind van, box di sentra usaha']],
+ 3:[['lolli','Lollipop','RM payroll BRI','Dekati HR, kunci tanggal di minggu gajian'],['jack','Jack man','HR perusahaan','Pengumuman ke pegawai, persetujuan potong gaji'],['gun','Wheel gun','BRI Finance','Meja auto approve dan take over di lokasi'],['tyre','Tyre carrier','Dealer mitra','Display unit, test drive, trade-in']]};
+$$('[data-crew]').forEach(el=>el.innerHTML=crew[el.dataset.crew].map(([i,r,w,d])=>`<div class="card crew"><svg viewBox="0 0 44 44" aria-hidden="true">${ico[i]}</svg><div><small>${r}</small><b>${w}</b><p>${d}</p></div></div>`).join(''));
+
+const runs={
+ 1:{t:'Urutan pit stop fast track',s:[['Awal bulan','Tarik daftar','Saringan internal BRI'],['≤5 hari','Consent','PDP lewat BRImo'],['≤2 hari','Pre-scoring','Bendera + limit'],['≤24 jam','Kontak','RM/PRM + BRI Finance'],['Jadwal nasabah','Concierge','Test drive & jemput berkas'],['≤1 hari','Putus','Jalur cepat'],['Hari antar','Cair','Mobil diantar']]},
+ 2:{t:'Urutan pit stop mikro niaga',s:[['Kunjungan','Perpanjangan','Mantri buka obrolan kendaraan'],['Hari sama','Consent','Berkas usaha dipakai ulang'],['Paket data','Kirim','Mutasi + kolektibilitas'],['Singkat','Survei','Data rekening BRI'],['Keputusan','Putus','BRI Finance'],['Cair','Unit niaga','Autodebet rekening usaha']]},
+ 3:{t:'Urutan pit stop satu fair',s:[['H-30','Dekati HR','MoU, kunci minggu gajian'],['H-21','Hitung limit','Pegawai eligible'],['H-14','Kunci unit','Harga & program dealer'],['H-7','Umumkan','HR + notifikasi BRImo'],['Hari H','Fair','Enam meja, SPK & approval'],['H+1–7','Follow-up','Program tetap berlaku'],['H+14','Laporan','Ke HR & evaluasi']]}};
+const fmt=x=>x.toFixed(1).replace('.',',')+' dtk';
+$$('[data-run]').forEach(el=>{
+ const r=runs[el.dataset.run];
+ el.innerHTML=`<div class="top"><b>${r.t}</b><span class="clock">0,0 dtk</span><button class="btn">▶ Jalankan pit stop</button></div><div class="steps">${r.s.map(([a,b,c])=>`<div class="step"><em>${a}</em><b>${b}</b><span>${c}</span></div>`).join('')}</div>`;
+ const st=[...el.querySelectorAll('.step')],ck=el.querySelector('.clock'),bt=el.querySelector('button');let tm;
+ bt.addEventListener('click',()=>{
+  clearInterval(tm);st.forEach(s=>s.classList.remove('lit'));
+  const t0=performance.now(),dur=2500,per=dur/st.length;
+  tm=setInterval(()=>{const e=performance.now()-t0,k=Math.min(st.length,Math.floor(e/per)+1);
+   st.forEach((s,i)=>s.classList.toggle('lit',i<k));ck.textContent=fmt(Math.min(e,dur)/1000);
+   if(e>=dur){clearInterval(tm);ck.textContent=fmt(2.5)+' · GO';bt.textContent='↻ Ulangi pit stop'}},50)});
+});
+
+const tabsets={
+ door:[['Saat perpanjangan','<b>Perpanjangan atau suplesi KMK/KI</b><p class="note">Mantri atau RM membuka obrolan kebutuhan kendaraan di kunjungan yang sama. Berkas usaha yang baru dikumpulkan dipakai ulang untuk KKB, dengan consent.</p>'],
+  ['Di unit/kanca','<b>Nasabah datang ke unit atau kanca</b><p class="note">CS, teller atau mantri yang melayani debitur KMK/KI lancar menawarkan mobil usaha dan mengirim referral dengan kode pribadi. Data leads dilengkapi dari berkas yang ada.</p>'],
+  ['Hari sentra','<b>Hari sentra bersama dealer niaga</b><p class="note">Unit demo pick-up, blind van dan box dipajang di sentra usaha atau pasar. Mantri mengundang debitur lancar di sentra itu; survei singkat memakai data rekening BRI.</p>']],
+ fair:[['Grand Fair','<b>Grand Fair · 6 kali</b><p class="note">Di kantor atau pabrik perusahaan ≥1.000 pegawai. 2 hari, 8–12 unit dari 3–4 merek.</p><b>Target per fair: 25 referral · 9 debitur</b>'],
+  ['Payroll Day','<b>Payroll Day · 12 kali</b><p class="note">Satu hari di kantor perusahaan payroll pada minggu gajian. Display unit dan meja Auto Approve, format yang sama dengan Booster Lebaran Januari.</p>'],
+  ['Fair Kawasan','<b>Fair Kawasan · 6 kali</b><p class="note">Satu titik untuk beberapa perusahaan payroll di satu kawasan industri atau perkantoran, supaya perusahaan kecil ikut masuk grid.</p>']],
+ zone:[['Zona 1','<b>Safety riding · klinik motor besar</b><p class="note" style="margin:2px 0">Bersama komunitas moge: pemilik usaha &amp; eksekutif.</p>'],
+  ['Zona 2','<b>Pameran mobil · tiga strategi, tiga unit</b><p class="note" style="margin:2px 0">Niaga, keluarga/EV, premium + test drive.</p>'],
+  ['Zona 3','<b>Developer · rumah + mobil</b><p class="note" style="margin:2px 0">KPR BRI &amp; KKB dalam satu kunjungan; akad KPR developer mitra dapat jalur Fast Track KKB.</p>']]};
+$$('[data-tabs]').forEach(tl=>{
+ const k=tl.dataset.tabs,set=tabsets[k],pane=document.getElementById(k);
+ tl.innerHTML=set.map(([l],i)=>`<button role="tab" id="t-${k}-${i}" aria-selected="${i==0}">${l}</button>`).join('');
+ const show=i=>{pane.innerHTML=set[i][1];tl.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',i==j))};
+ tl.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>show(i)));show(0);
+});
+
+$('#fairq').innerHTML=[['Q1',6],['Q2',6],['Q3',7],['Q4',5]].map(([q,v])=>`<div><span>${q}</span><i style="width:${v/7*100}%;background:var(--r)"></i><span>${v} fair</span></div>`).join('');
+$('#desks').innerHTML=[['Cek limit','Scan QR atau BRImo, limit tampil'],['Pilih unit','Keluarga, MPV, city car, EV, second'],['Test drive','Rute pendek, daftar dulu'],['Auto approve','SPK & persetujuan hari itu'],['Trade-in','Taksir mobil lama, pasangan ikut'],['Take over','Simulasi pindah cicilan di tempat']].map(([a,b],i)=>`<div class="card"><span class="num" style="font-size:30px;color:var(--r)">${i+1}</span><b style="display:block">${a}</b><span class="note">${b}</span></div>`).join('');
+
+const cal=[['Momentum pasar','m',['Imlek 6 Feb · Ramadan ±8 Feb · Lebaran 10–11 Mar','IIMS 29 Apr–9 Mei · Iduladha 17 Mei · pasca-THR','Tahun ajaran baru · GIIAS (tgl menyusul) · 17 Agustus','GJAW (tgl menyusul) · bonus akhir tahun · Nataru']],
+ ['Pit box 1','',['Prewash daftar #1 · event CFD 24 Jan · Imlek','Undangan VIP IIMS · gathering Prioritas','GIIAS: EV & premium · prewash ulang','GJAW & ganti unit · beli pra tutup buku']],
+ ['Pit box 2','',['Stok pra-Lebaran · pilot 2–3 kanca','Panen raya · rollout semua kanca','Sentra usaha & distribusi','Stok Nataru · program dealer']],
+ ['Pit box 3','',['6 fair: Payroll Day 4, Grand 1, Kawasan 1','6 fair: Grand 2, Day 3, Kawasan 1','7 fair: Grand 2, Day 3, Kawasan 2','5 fair: Grand 1, Day 2, Kawasan 2']],
+ ['Pit crew referral','',['Reward live · poin ganda Maret','Papan Podium Q1','Poin ganda Jul–Agu','Poin ganda Nov–Des · Champion']]];
+$('#cal').innerHTML=cal.map(([h,c,v])=>`<tr><th>${h}</th>${v.map(x=>`<td class="${c}">${x}</td>`).join('')}</tr>`).join('');
+const Q=[24.2,37.0,46.7,53.1];
+$('#qcair').innerHTML=Q.map((v,i)=>`<div><span>Q${i+1}</span><i style="width:${v/53.1*100}%"></i><span>Rp${id(v)} M</span></div>`).join('');
+
+$('#roles').innerHTML=[['Front Liner','CS & teller','Menangkap minat nasabah di counter dan BRImo, lalu mengirim referral dengan kode referral pribadi.','Semua pit box'],
+ ['Operasional Kredit','Admin & operasional kredit','Menandai debitur KMK/KI yang lancar dan pegawai payroll dari berkas yang ditangani, lalu memastikan data leads lengkap.','Pit box 2 & 3'],
+ ['Marketing','RM, PRM, Mantri & tenaga pemasar','Melakukan kontak pertama ke leads terkurasi dan menawarkan program sesuai strategi.','Lollipop di tiap pit box']].map(([a,b,c,d])=>`<div class="card"><h3>${a}</h3><small class="note">${b}</small><p style="font-size:15px">${c}</p><b style="color:var(--or);font-size:14px">${d}</b></div>`).join('');
+const x2=[2,6,7,10,11];
+$('#months').innerHTML='JFMAMJJASOND'.split('').map((m,i)=>`<div class="${x2.includes(i)?'x2':''}" title="${x2.includes(i)?'Poin 2×':''}">${m}</div>`).join('');
+
+$('#jantl').innerHTML=[['4–10 Jan','Kick-off','Kuota ready stock, leads payroll, izin CFD, MoU mitra'],['11–17 Jan','Roadshow','Payroll Day; undang Prioritas, LNP, BOD, Mikro/SME'],['Minggu, 24 Jan','Event CFD','CFD CPI 06.00–10.00, approval di tempat'],['25–31 Jan','Tutup SPK','Follow-up H+7, cut-off SPK 31 Jan, undian'],['1–7 Feb','Antar unit','Cair & unit diantar sebelum Ramadan'],['±10 Mar','Siap mudik','Lebaran; cek gratis H-14']].map(([a,b,c])=>`<div><em>${a}</em><b>${b}</b>${c}</div>`).join('');
+
+$('#gauge').innerHTML=[['≥95%','referral dihubungi ≤24 jam','Pegang: BRI Finance + RM/PRM'],['≤7','hari kerja, referral sampai cair (median)','Pegang: BRI Finance'],['≥35%','konversi referral → cair','Pegang: semua pit box'],['≥75%','approval rate berkas lengkap','Pegang: BRI Finance + jack man'],['≤1,5%','NPF portofolio referral','Pegang: BRI Finance'],['≥90%','kanca aktif mereferal tiap bulan','Pegang: pit crew referral']].map(([a,b,c])=>`<div class="card"><span class="num">${a}</span><small>${b}</small><em>${c}</em></div>`).join('');
+
+const cum=Q.map((v,i)=>Q.slice(0,i+1).reduce((a,b)=>a+b,0));
+const opts=[['Total tiga pit box',1],...box.map(b=>['Pit box '+b.n+' · '+b.name,b.p/100])];
+$('#sbox').innerHTML=opts.map(([l],i)=>`<option value="${i}">${l}</option>`).join('');
+const sim=()=>{
+ const sh=opts[+$('#sbox').value][1],q=+$('#sq').value,t=cum[q]*sh,r=parseFloat($('#sreal').value)||0,n=parseFloat($('#snpf').value)||0,p=r/t*100;
+ let f,c;if(n>1.5||p<85){f='Pit stop wajib';c='#b91c1c'}else if(p<100){f='Waspada';c='var(--y)'}else{f='On track';c='var(--g)'}
+ const why=n>1.5?'NPF di atas 1,5%':p<85?'realisasi di bawah 85% target':p<100?'realisasi 85–99% target':'realisasi ≥100% target';
+ const el=$('#sres');el.style.background=c;
+ el.innerHTML=`<span class="num">${id(p)}%</span><div><b style="font:800 26px 'Barlow Condensed'">${f}</b><br>Rp${id(r)} M dari target kumulatif Rp${id(t)} M · ${why}</div>`;
+};
+['#sbox','#sq','#sreal','#snpf'].forEach(s=>$(s).addEventListener('input',sim));sim();
+
+const pc=[['Q1 · Fondasi & pilot','31 Mar','SLA ≥90%, CR ≥30%','Memorandum JGI, booster Lebaran & event CFD CPI, reward pekerja live',420],
+ ['Q2 · Scale-up','30 Jun','≥Rp58 M, NPF ≤1,5%','Rollout tiga strategi ke semua kanca, auto fair instansi',584],
+ ['Q3 · Akselerasi','30 Sep','≥Rp102 M, CR ≥35%','GIIAS, paket EV Fast Track, poin ganda reward',654],
+ ['Q4 · Final lap','31 Des','Rp161 M, 816 debitur','GJAW, program dealer akhir tahun, poin ganda reward',677]];
+$('#road').innerHTML=pc.map(([a,d,k,w,ref],i)=>`<div class="card"><b>${a}</b><span class="num" style="display:block">Rp${id(cum[i])} M</span><small>kumulatif · Rp${id(Q[i])} M di kuartal ini · ${ref} referral</small><div class="bar"><i style="width:${cum[i]/161*100}%"></i></div><p style="margin-top:12px"><b>Pit check ${d}:</b> ${k}</p><p class="note" style="margin:4px 0 0">${w}</p></div>`).join('');
+
+
+// donut
+{const dn=$('#dn'),ctr=$('#dctr');let a0=-Math.PI/2,sel=0;const R1=92,R0=58;
+ const arc=(a,b)=>{const p=(r,t)=>`${100+r*Math.cos(t)},${100+r*Math.sin(t)}`,l=b-a>Math.PI?1:0;return `M${p(R1,a)}A${R1},${R1} 0 ${l} 1 ${p(R1,b)}L${p(R0,b)}A${R0},${R0} 0 ${l} 0 ${p(R0,a)}Z`};
+ dn.innerHTML=box.map(b=>{const a=a0,e=a0+b.p/100*2*Math.PI-0.02;a0+=b.p/100*2*Math.PI;return `<path d="${arc(a,e)}" fill="${b.c}" tabindex="0" role="button" aria-label="Pit box ${b.n} ${b.name}" data-n="${b.n}"></path>`}).join('');
+ const show=n=>{sel=sel===n?0:n;const b=box.find(x=>x.n===sel);
+  dn.querySelectorAll('path').forEach(p=>p.classList.toggle('dim',sel&&+p.dataset.n!==sel));
+  $$('.lane').forEach(l=>l.classList.toggle('dim',sel&&+l.dataset.n!==sel));
+  ctr.innerHTML=b?`<small>Pit box ${b.n}</small><b>${b.name}</b><small>Rp${id(b.rp)} M · ${id(b.deb)} debitur<br>CR ${b.cr}% · rata-rata Rp${b.avg} jt</small>`:`<small>Target 2027</small><b>Rp161 M</b><small>816 debitur · 3 pit box</small>`};
+ dn.querySelectorAll('path').forEach(p=>{p.addEventListener('click',()=>show(+p.dataset.n));p.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();show(+p.dataset.n)}})});
+ show(0);}
+// calculator
+{box.forEach(b=>b.cx=Math.round(b.deb/b.ref*1000)/10);const st=box.map(b=>({ref:b.ref,cr:b.cx}));
+ $('#calc').innerHTML=box.map((b,i)=>`<div class="row"><b style="color:${b.c}">Pit box ${b.n}<br><span style="color:var(--ink)">${b.name}</span></b>
+ <div><label for="cr${i}r">Referral: <span id="vr${i}"></span></label><input type="range" id="cr${i}r" min="${Math.round(b.ref*.5)}" max="${Math.round(b.ref*1.5)}" step="1"></div>
+ <div><label for="cr${i}c">Konversi: <span id="vc${i}"></span></label><input type="range" id="cr${i}c" min="20" max="50" step="0.1"></div>
+ <div><output id="vo${i}"></output><small style="display:block;color:var(--mute)" id="vd${i}"></small></div></div>`).join('');
+ const draw=()=>{let tot=0;box.forEach((b,i)=>{const r=st[i].ref,c=st[i].cr,d=r*c/100,rp=d*b.avg/1000;tot+=rp;
+  $('#vr'+i).textContent=id(r);$('#vc'+i).textContent=id(c)+'%';$('#vo'+i).textContent='Rp'+id(rp)+' M';$('#vd'+i).textContent=id(Math.round(d))+' debitur'});
+  const mx=Math.max(200,tot*1.05);$('#ctrack').style.width=tot/mx*100+'%';$('#cfin').style.setProperty('--f',161/mx*100);
+  $('#ctot').textContent='Rp'+id(tot)+' M';const g=tot-161;$('#cgap').innerHTML=Math.abs(g)<0.05?'<span style="color:var(--g)">Tepat di garis finis</span>':g>0?`<span style="color:var(--g)">Lewat garis finis +Rp${id(g)} M</span>`:`<span style="color:#b91c1c">Kurang Rp${id(-g)} M dari garis finis</span>`};
+ const sync=()=>{box.forEach((b,i)=>{$('#cr'+i+'r').value=st[i].ref;$('#cr'+i+'c').value=st[i].cr});draw()};
+ box.forEach((b,i)=>{$('#cr'+i+'r').addEventListener('input',e=>{st[i].ref=+e.target.value;draw()});$('#cr'+i+'c').addEventListener('input',e=>{st[i].cr=+e.target.value;draw()})});
+ $('#creset').addEventListener('click',()=>{box.forEach((b,i)=>{st[i].ref=b.ref;st[i].cr=b.cx});sync()});
+ sync();}
+// calendar quarter pick
+{const qp=$('#qpick'),tb=$('.cal');let q=-1;
+ qp.innerHTML=['Semua','Q1','Q2','Q3','Q4'].map((l,i)=>`<button aria-pressed="${i==0}" data-q="${i-1}">${l}</button>`).join('');
+ const pick=n=>{q=n;qp.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',+b.dataset.q===n));
+  tb.querySelectorAll('tr').forEach(tr=>[...tr.cells].forEach((c,i)=>c.classList.toggle('hi',n>=0&&i===n+1)));
+  $$('#qcair div').forEach((d,i)=>d.style.opacity=n<0||i===n?1:.35)};
+ qp.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.q)));
+ tb.querySelectorAll('th[data-q]').forEach(t=>t.addEventListener('click',()=>pick(q===+t.dataset.q?-1:+t.dataset.q)));
+ pick(-1);}
+// start lights + count-up
+{const L=$$('.lights i'),msg=$('#lmsg'),go=$('#lgo'),K=$$('[data-to]');let tm=[];
+ const fmtK=(e,v)=>e.textContent=(e.dataset.pre||'')+Math.round(v).toLocaleString('id-ID')+(e.dataset.suf||'');
+ const count=()=>{const t0=performance.now();const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1200)),ease=1-(1-k)**3;K.forEach(e=>fmtK(e,+e.dataset.to*ease));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+ const run=()=>{tm.forEach(clearTimeout);tm=[];L.forEach(l=>l.classList.remove('on'));msg.textContent='Lampu menyala…';K.forEach(e=>fmtK(e,0));
+  L.forEach((l,i)=>tm.push(setTimeout(()=>l.classList.add('on'),400+i*450)));
+  tm.push(setTimeout(()=>{L.forEach(l=>l.classList.remove('on'));msg.textContent='Lights out, gas!';go.textContent='↻ Start ulang';count()},400+5*450+500))};
+ go.addEventListener('click',run);
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)run();}
+// scroll progress
+{const pg=$('#prog');const up=()=>{const h=document.documentElement;pg.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'};addEventListener('scroll',up,{passive:true});up();}
+const secs=$$('section[id]'),links=$$('nav a');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>io.observe(s));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
