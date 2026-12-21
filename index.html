@@ -64,7 +64,8 @@ repeating-linear-gradient(180deg,var(--blue) 0 26px,#e7eefc 26px 30px);border-bo
 .btn:hover{transform:translateY(-2px)}
 .btn.ghost{background:#fff;color:var(--ink);box-shadow:0 10px 26px -14px #13245c55}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--or);outline-offset:3px}
-.chips{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+@media(max-width:520px){.chips{grid-template-columns:minmax(0,1fr)}}
 .chip{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:12px 18px;box-shadow:0 10px 26px -16px #13245c55;font:800 16px "Plus Jakarta Sans"}
 .chip b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:15px}
 .chip small{display:block;font:500 13px Inter;color:var(--mute)}
@@ -101,7 +102,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,[t
 .stops button{min-width:68px;height:68px;padding:0 10px!important;white-space:nowrap;border-radius:34px;border:5px solid var(--c);background:#fff;color:var(--c);font:800 14px/1 "Plus Jakarta Sans";cursor:pointer;transition:.2s;padding:0}
 .stops button[aria-pressed=true]{background:var(--c);color:#fff;transform:scale(1.08)}
 .stops li span{font:800 14px/1.25 "Plus Jakarta Sans";color:var(--ink)}
-.detail{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:20px;background:var(--dt,#eaf4ec);border-radius:22px;padding:24px 28px;margin-top:18px}
+.detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;background:var(--dt,#eaf4ec);border-radius:22px;padding:22px;margin-top:18px}
+.detail .dh{grid-column:1/-1;display:flex;align-items:center;gap:14px}
+.detail .dh i{font:800 14px "Plus Jakarta Sans";font-style:normal;background:var(--c);color:#fff;border-radius:20px;padding:6px 14px;white-space:nowrap}
+.detail .dh b{margin:0;font-size:22px;letter-spacing:-.02em}
+.detail .dc{background:#fff;border-radius:16px;padding:16px 18px;display:flex;flex-direction:column}
+@media(max-width:700px){.detail{grid-template-columns:minmax(0,1fr)}}
 .detail small{display:block;font:800 12px "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--c)}
 .detail b{font:700 17px/1.35 "Plus Jakarta Sans";display:block;margin-top:4px}
 /* watch */
@@ -236,6 +242,12 @@ repeating-conic-gradient(from 22.5deg,#f3e3b3 0 12.5%,transparent 0 25%) 0 0/56p
 .card.th-imlek{background:linear-gradient(180deg,#fff 55%,#fff0ea)}
 .card.th-ramadan{background:linear-gradient(180deg,#fff 55%,#eef1fb)}
 .card.th-lebaran{background:linear-gradient(180deg,#fff 55%,#eef7ee)}
+.card.th-panen{background:linear-gradient(180deg,#fff 55%,#fdf6e3)}.card.th-thr{background:linear-gradient(180deg,#fff 55%,#fdeef3)}
+.card.th-iims{background:linear-gradient(180deg,#fff 55%,#f6f1e4)}.card.th-adha{background:linear-gradient(180deg,#fff 55%,#edf6f2)}
+.scene .shine{animation:gl 2.2s ease-in-out infinite alternate}
+.scene .walk{animation:drive 16s linear infinite}.scene .walk2{animation:drive 20s linear infinite;animation-delay:-9s}
+.scene .bob{transform-box:fill-box;transform-origin:50% 100%;animation:bob .9s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-3px)}}
+.scene .beam{transform-box:fill-box;transform-origin:50% 0;animation:beam 4s ease-in-out infinite alternate}@keyframes beam{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
 .card{transition:background .5s}
 .stops li.fest button{box-shadow:0 0 0 3px #fff,0 0 0 6px #e9b949}
 .stops li.fest span::after{content:" ✦";color:#d39b16}
@@ -251,8 +263,9 @@ repeating-conic-gradient(from 22.5deg,#f3e3b3 0 12.5%,transparent 0 25%) 0 0/56p
 .dots i{aspect-ratio:1;border-radius:3px;background:#cfe6d3;transition:background .25s}
 .dots i.on{background:var(--green)}
 .rs label{font-weight:600;font-size:14px;display:block}
-.rs .out{display:flex;gap:22px;flex-wrap:wrap;margin-top:10px}
-.rs .out div{background:#fff;border-radius:16px;padding:12px 16px;min-width:150px}
+.rs .out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+@media(max-width:600px){.rs .out{grid-template-columns:minmax(0,1fr)}}
+.rs .out div{background:#fff;border-radius:16px;padding:12px 16px}
 .rs .out b{display:block;font:800 26px "Plus Jakarta Sans";letter-spacing:-.02em;color:var(--green)}
 .rs .out small{color:var(--mute);font-size:13px}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px;position:relative;z-index:2}
@@ -403,6 +416,43 @@ ${Array.from({length:40},(_,i)=>`<circle class="tw" cx="${(i*97)%1000}" cy="${(i
 ${[[700,40],[760,80],[960,50]].map(([x,l])=>`<g class="lan"><line x1="${x}" y1="0" x2="${x}" y2="${l}" stroke="#d7b45a" stroke-width="1.5"/><path d="M${x-9} ${l} h18 l-3 7 h-12z" fill="#d7b45a"/><path d="M${x-13} ${l+7} h26 l5 12 v26 l-6 9 h-24 l-6 -9 v-26z" fill="#0d1d4a" stroke="#d7b45a" stroke-width="1.5"/><path d="M${x-8} ${l+17} h16 v24 h-16z" fill="#ffcf6b" class="tw"/></g>`).join('')}
 <g fill="#06102c"><rect x="0" y="176" width="1000" height="40"/><path d="M560 176 v-40 q40 -50 80 0 v40z"/><circle cx="600" cy="92" r="5"/><rect x="598" y="78" width="4" height="12"/><rect x="520" y="110" width="14" height="66"/><path d="M520 110 l7 -22 7 22z"/><rect x="666" y="110" width="14" height="66"/><path d="M666 110 l7 -22 7 22z"/><path d="M420 176 v-26 q20 -26 40 0 v26z"/><path d="M740 176 v-30 q24 -30 48 0 v30z"/><rect x="300" y="150" width="90" height="26"/><rect x="820" y="156" width="140" height="20"/></g>
 </svg>`},
+panen:{c:'#a66a00',dt:'#fdf6e3',k:'Panen raya · Maret–April',t:'Hasil tani butuh angkutan.',d:'Sentra pertanian sibuk mengangkut gabah. Pick-up dan light truck baru untuk debitur KMK/KI lancar; survei singkat pakai data rekening BRI.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="pn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc3e8"/><stop offset=".55" stop-color="#ffe3a3"/><stop offset="1" stop-color="#f2b84b"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#pn)"/><circle cx="820" cy="70" r="38" fill="#fff3c2" class="shine"/>
+<path d="M0 110 Q250 90 500 108 T1000 100 V210 H0z" fill="#9cc56a"/>
+${[0,1,2,3,4,5].map(i=>`<path d="M0 ${122+i*15} Q250 ${112+i*15} 500 ${124+i*15} T1000 ${118+i*15}" stroke="${i%2?'#e8b93c':'#d9a520'}" stroke-width="8" fill="none"/>`).join('')}
+${[[600,140],[660,150],[720,138],[900,146]].map(([x,y])=>`<g class="bob" fill="#4a3210"><path d="M${x-16} ${y-22} l16 -10 16 10z"/><circle cx="${x+2}" cy="${y-16}" r="5"/><path d="M${x-4} ${y-12} q10 2 14 12 l-6 14 h-6 l2 -12 -8 -4z"/><path d="M${x+10} ${y} l14 6" stroke="#4a3210" stroke-width="3"/></g>`).join('')}
+<g class="drive" fill="#2b1d08"><rect x="0" y="150" width="70" height="26" rx="3"/><path d="M70 176 v-30 h22 l16 16 v14z"/><path d="M76 150 h14 l10 10 h-24z" fill="#9fd3f0"/><circle cx="20" cy="180" r="9"/><circle cx="90" cy="180" r="9"/><g fill="#f5e1a4"><rect x="4" y="134" width="20" height="16" rx="5"/><rect x="26" y="132" width="20" height="18" rx="5"/><rect x="48" y="136" width="18" height="14" rx="5"/><rect x="14" y="120" width="20" height="15" rx="5"/></g></g>
+</svg>`},
+thr:{c:'#c2185b',dt:'#fdeef3',k:'Pasca-THR · April–Mei',t:'THR cair, belanja ramai.',d:'Pegawai baru menerima THR: momen pindahkan cicilan mobil dari leasing lain ke potong gaji, plus notifikasi limit di BRImo.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="tr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset="1" stop-color="#ff5e8a"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#tr)"/>
+<g fill="#fff" opacity=".22"><rect x="560" y="40" width="130" height="140" rx="6"/><rect x="710" y="20" width="150" height="160" rx="6"/><rect x="880" y="55" width="110" height="125" rx="6"/></g>
+<g fill="#fff"><rect x="585" y="62" width="80" height="22" rx="11"/><rect x="740" y="40" width="90" height="24" rx="12"/><rect x="900" y="74" width="70" height="20" rx="10"/></g>
+<g font-family="Plus Jakarta Sans" font-weight="800" font-size="14" fill="#c2185b"><text x="625" y="78" text-anchor="middle">SALE</text><text x="785" y="57" text-anchor="middle">DISKON</text><text x="935" y="89" text-anchor="middle">THR</text></g>
+${[[600,20],[650,40],[760,10],[860,30],[950,15]].map(([x,y],i)=>`<g class="tw"><circle cx="${x}" cy="${y+i*4}" r="9" fill="#ffd54a" stroke="#d99a00" stroke-width="2"/></g>`).join('')}
+<rect x="0" y="180" width="1000" height="30" fill="#7a1035" opacity=".35"/>
+${[[560,'#ffd54a','#2550b0'],[680,'#2550b0','#fff'],[790,'#fff','#ffd54a'],[900,'#ffd54a','#fff']].map(([o,b1,b2])=>`<g class="bob"><g transform="translate(${o} 0)" fill="#3a0a1e"><circle cx="40" cy="112" r="9"/><path d="M30 124 h20 l6 34 h-32z"/><rect x="31" y="158" width="7" height="24"/><rect x="43" y="158" width="7" height="24"/><rect x="52" y="140" width="18" height="22" rx="3" fill="${b1}"/><path d="M56 140 q5 -8 10 0" stroke="${b1}" stroke-width="2.5" fill="none"/><rect x="12" y="142" width="16" height="20" rx="3" fill="${b2}"/></g></g>`).join('')}
+</svg>`},
+iims:{c:'#9a7a2c',dt:'#f6f1e4',k:'IIMS · 29 April–9 Mei 2027',t:'Jalur VIP Prioritas & LNP.',d:'Undangan VIP untuk nasabah Prioritas, LNP dan BOD Komersial: test drive premium dan EV, limit pre-approved, keputusan ≤1 hari.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="ii" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0c10"/><stop offset="1" stop-color="#23201a"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e3a1"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#8a6a22"/></linearGradient><linearGradient id="bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4" stop-opacity=".55"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></linearGradient></defs>
+<rect width="1000" height="210" fill="url(#ii)"/>
+<path class="beam" d="M640 0 l-70 200 h140z" fill="url(#bm)"/><path class="beam" style="animation-delay:-2s" d="M860 0 l-60 200 h120z" fill="url(#bm)"/>
+${Array.from({length:26},(_,i)=>`<circle class="tw" cx="${520+(i*37)%470}" cy="${(i*29)%120+10}" r="${i%3?1.3:2.2}" fill="#f7e3a1"/>`).join('')}
+<ellipse cx="760" cy="186" rx="190" ry="16" fill="#3a3020"/><ellipse cx="760" cy="182" rx="170" ry="11" fill="url(#gd)" opacity=".6"/>
+<g fill="#050507" stroke="url(#gd)" stroke-width="2.5"><path d="M610 172 q4 -20 40 -24 l40 -26 h100 l48 26 q50 4 54 24z"/><circle cx="660" cy="174" r="15"/><circle cx="850" cy="174" r="15"/></g>
+<path d="M700 146 l32 -20 h50 l26 20z" fill="#1d1d24" stroke="url(#gd)" stroke-width="1.5"/>
+<g transform="translate(560 40) rotate(-8)"><rect width="120" height="74" rx="10" fill="url(#gd)"/><rect x="12" y="22" width="22" height="16" rx="3" fill="#8a6a22"/><text x="12" y="62" font-family="Plus Jakarta Sans" font-weight="800" font-size="13" fill="#2a1f08">PRIORITAS</text></g>
+</svg>`},
+adha:{c:'#0f7a5c',dt:'#edf6f2',k:'Selamat Hari Raya Iduladha 1448 H',t:'Berbagi lewat kurban.',d:'Libur 17 Mei: atur ulang jadwal fair dan antar unit. Musim angkut hewan kurban juga momen pick-up niaga untuk peternak dan pedagang.',
+svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="ad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e5a49"/><stop offset=".6" stop-color="#2f9a74"/><stop offset="1" stop-color="#f1d58a"/></linearGradient><mask id="am"><rect width="1000" height="210" fill="#fff"/><circle cx="906" cy="44" r="24" fill="#000"/></mask></defs>
+<rect width="1000" height="210" fill="url(#ad)"/><circle cx="890" cy="54" r="30" fill="#ffe7a0" mask="url(#am)"/>
+<g fill="#0a3d31"><path d="M560 170 v-36 q34 -44 68 0 v36z"/><rect x="540" y="104" width="12" height="66"/><path d="M540 104 l6 -20 6 20z"/><rect x="636" y="104" width="12" height="66"/><path d="M636 104 l6 -20 6 20z"/><rect x="0" y="168" width="1000" height="42"/></g>
+<path d="M0 172 H1000" stroke="#7fcfa9" stroke-width="2" opacity=".5"/>
+<g class="bob" fill="#2a1a0c"><rect x="700" y="128" width="100" height="40" rx="20"/><path d="M796 132 q22 -8 30 8 l-4 20 q-12 4 -22 -4z"/><path d="M812 126 q-6 -10 -14 -8 M826 128 q8 -10 14 -6" stroke="#f1e3c2" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="710" y="160" width="9" height="30"/><rect x="728" y="160" width="9" height="30"/><rect x="770" y="160" width="9" height="30"/><rect x="786" y="160" width="9" height="30"/><path d="M702 134 q-14 10 -10 30" stroke="#2a1a0c" stroke-width="3" fill="none"/><ellipse cx="740" cy="140" rx="14" ry="8" fill="#f1e3c2" opacity=".6"/></g>
+<g class="bob" style="animation-delay:-.4s" fill="#2a1a0c"><ellipse cx="900" cy="158" rx="30" ry="15"/><path d="M924 150 q16 -10 22 2 l-4 12 q-8 2 -16 -4z"/><path d="M936 144 q-2 -14 10 -16" stroke="#2a1a0c" stroke-width="3" fill="none"/><path d="M940 164 l2 8" stroke="#2a1a0c" stroke-width="2"/><rect x="880" y="166" width="6" height="22"/><rect x="892" y="166" width="6" height="22"/><rect x="906" y="166" width="6" height="22"/><rect x="916" y="166" width="6" height="22"/></g>
+${[[480,30],[520,56]].map(([x,l])=>`<g class="lan"><line x1="${x}" y1="0" x2="${x}" y2="${l}" stroke="#f1d58a" stroke-width="1.5"/><path d="M${x-10} ${l+6} h20 l4 10 v20 l-5 7 h-18 l-5 -7 v-20z" fill="#0a3d31" stroke="#f1d58a" stroke-width="1.5"/><path d="M${x-5} ${l+15} h10 v18 h-10z" fill="#ffd77a" class="tw"/></g>`).join('')}
+</svg>`},
 lebaran:{c:'#1f7a45',dt:'#eef7ee',k:'Selamat Hari Raya Idulfitri 1448 H',t:'Mohon maaf lahir dan batin.',d:'Musim mudik: mobil baru sudah di tangan sebelum pulang kampung. Cuti bersama menggeser SLA, jadi pencairan dijadwalkan sebelum dan sesudah libur.',
 svg:`<svg viewBox="0 0 1000 210" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f5132"/><stop offset=".65" stop-color="#3f9b5f"/><stop offset="1" stop-color="#f4d58d"/></linearGradient></defs>
 <rect width="1000" height="210" fill="url(#lb)"/><circle cx="760" cy="150" r="60" fill="#ffe39a" opacity=".85"/>
@@ -450,10 +500,10 @@ const laps=[
  {pill:'Lap 3 · Q2 scale-up',c:'#f37021',dt:'#fdf0e6',sign:'Q2<br>SCALE<br>UP',ey:'Lap 3 · April–Juni · scale-up',t1:'Rp37,0 M: tiga strategi',t2:'jalan di semua kanca.',
   lede:'Strategi yang sudah dipilotkan dibawa ke semua kanca. Pasca-THR jadi momen take over cicilan pegawai, IIMS jadi panggung fast track.',
   tiles:[['Rp37,0 M','target cair Q2 · 23%',1],['Rp61,2 M','kumulatif akhir Juni'],['584','referral Q2'],['≥Rp58 M','syarat pit check 30 Jun']],
-  stops:[['Apr','Panen raya','Angkutan hasil tani di sentra pertanian; rollout pit box 2 ke semua kanca','Pit box 2','Demo unit niaga di sentra'],
-   ['Apr–Mei','Pasca-THR','Take over cicilan mobil pegawai ke potong gaji; notifikasi BRImo','Pit box 3','Meja take over di fair'],
-   ['29 Apr–9 Mei','IIMS','Undangan VIP nasabah Prioritas & BOD; gathering Prioritas','Pit box 1','Leads premium & EV'],
-   ['17 Mei','Iduladha','Libur nasional; atur jadwal fair dan antar unit','Semua pit box','Kalender kerja aman'],
+  stops:[['Apr','Panen raya','Angkutan hasil tani di sentra pertanian; rollout pit box 2 ke semua kanca','Pit box 2','Demo unit niaga di sentra','panen'],
+   ['Apr–Mei','Pasca-THR','Take over cicilan mobil pegawai ke potong gaji; notifikasi BRImo','Pit box 3','Meja take over di fair','thr'],
+   ['29 Apr–9 Mei','IIMS','Undangan VIP nasabah Prioritas & BOD; gathering Prioritas','Pit box 1','Leads premium & EV','iims'],
+   ['17 Mei','Iduladha','Libur nasional; atur jadwal fair dan antar unit','Semua pit box','Kalender kerja aman','adha'],
    ['Q2','6 fair','Grand Fair 2, Payroll Day 3, Fair Kawasan 1','Pit box 3','Auto fair instansi'],
    ['30 Jun','Pit check 2','≥Rp58 M kumulatif dan NPF ≤1,5%','Steering Committee','Bendera Q2']],
   watch:['Volume naik: NPF portofolio referral harus tetap ≤1,5%','≥90% kanca aktif mereferal tiap bulan setelah rollout','Take over niaga dihitung bersama plafon KMK/KI agar tidak over-leverage','Syarat take over “lancar ≥12 bulan” masih usulan, cocokkan dengan ketentuan BRI Finance'],
@@ -494,10 +544,10 @@ ${L.rs?RS:''}
 <p class="src">${L.src}</p>
 </div></section>`).join('')+'<div class="gap" data-t="GARASI" data-c="#2550b0,#4a9e52,#f37021"></div>';
 const showStop=(k,i)=>{const s=laps[k].stops[i],th=SCN[s[5]],sc=$('#scn'+k),card=$('#lap'+(k+1)+' .card'),det=$('#det'+k);
- card.classList.remove('th-imlek','th-ramadan','th-lebaran');sc.classList.remove('on');
+ card.classList.remove('th-imlek','th-ramadan','th-lebaran','th-panen','th-thr','th-iims','th-adha');sc.classList.remove('on');
  if(th){card.classList.add('th-'+s[5]);sc.classList.toggle('top',s[5]=='lebaran');sc.innerHTML=th.svg+`<div class="tx"><small>${th.k}</small><b>${th.t}</b><span>${th.d}</span></div>`;void sc.offsetWidth;sc.classList.add('on');det.style.setProperty('--c',th.c);det.style.setProperty('--dt',th.dt)}
  else{det.style.setProperty('--c',laps[k].c);det.style.setProperty('--dt',laps[k].dt)}
- $('#det'+k).innerHTML=`<div><small>${s[0]}</small><b>${s[1]}</b></div><div><small>Yang terjadi</small><b>${s[2]}</b></div><div><small>Pit box</small><b>${s[3]}</b></div><div><small>Output</small><b>${s[4]}</b></div>`;
+ $('#det'+k).innerHTML=`<div class="dh"><i>${s[0]}</i><b>${s[1]}</b></div><div class="dc"><small>Yang terjadi</small><b>${s[2]}</b></div><div class="dc"><small>Pit box</small><b>${s[3]}</b></div><div class="dc"><small>Output</small><b>${s[4]}</b></div>`;
  $$(`.stops button[data-k="${k}"]`).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))};
 $$('.stops button').forEach(b=>b.addEventListener('click',()=>showStop(+b.dataset.k,+b.dataset.i)));
 laps.forEach((_,k)=>showStop(k,0));
