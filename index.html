@@ -92,6 +92,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,[t
 .tile{border-radius:22px;padding:22px;background:var(--t,#eef3fc)}
 .tile .num{display:block;white-space:nowrap;font-size:clamp(26px,2.6vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--tc,var(--ink))}
 .tile small{display:block;margin-top:8px;color:var(--mute);font-size:14px;line-height:1.4}
+.g26 .tile .num{font-size:clamp(22px,2vw,30px)}
+.g26d .dh{flex-wrap:wrap}
 .tile.fill{background:var(--tc)}.tile.fill .num,.tile.fill small{color:#fff}
 /* stops road */
 .stops{position:relative;margin:28px 0 10px;padding:0 10px}
@@ -384,6 +386,34 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 </div>
 </section>
 
+<div class="gap" data-t="GRID 2026" data-c="#13245c,#2550b0,#9db8ff"></div>
+
+<!-- GRID 2026 · TARGET & GAP RKA -->
+<section class="blk" data-pill="Grid 2026 · target & gap" id="grid2026"><div class="card">
+<div class="head"><div class="sign" style="--c:var(--navy)"><div class="face">GRID<br>2026</div><div class="post"></div></div>
+<div><p class="ey">Target & gap RKA · posisi start dari 2026</p><h2 class="two"><span>Volume 2026 sudah lewat RKA.</span><span style="color:var(--blue)">Kuncinya konversi 35%.</span></h2>
+<p class="lede">RO Makassar dengan 19 cabang BRI berpasangan dengan BRI Finance Makassar 1, Makassar 2, Kendari, Palopo dan Watampone. Realisasi 2026 sudah Rp4,6 M di atas RKA 2027, jadi yang dikejar adalah unit dan konversi: dari 19,7% ke 35%.</p></div></div>
+<div class="tiles g26">
+<div class="tile fill" style="--tc:var(--blue)"><span class="num">Rp165,58 M</span><small>realisasi Jan–Nov 2026 · RKA 2027 Rp161 M (−Rp4,58 M, −3%)</small></div>
+<div class="tile" style="--tc:var(--navy)"><span class="num">621 → 816</span><small>unit 2026 ke target 2027 · +195 unit (+31%)</small></div>
+<div class="tile" style="--tc:var(--navy)"><span class="num">19,7% → 35%</span><small>konversi 621 dari 3.160 leads · naik 15,3 poin persentase</small></div>
+<div class="tile" style="--tc:var(--navy)"><span class="num">Rp267 → 198 jt</span><small>rata-rata pembiayaan 2026 ke 2027 · butuh lebih banyak unit</small></div>
+</div>
+<div class="detail g26d" style="--c:var(--blue);--dt:#eef3fc">
+<div class="dh"><i>Diagnosis</i><b>Hambatan utama dan akar masalah</b></div>
+<div class="dc"><small>Hambatan 1</small><b>Konversi baru 19,7%, jauh dari target 35%.</b></div>
+<div class="dc"><small>Hambatan 2</small><b>Target menumpuk di akhir tahun: Q4 memikul 33% target.</b></div>
+<div class="dc"><small>Akar masalah</small><b>Leads unggul di jumlah (3.160, 162% target), belum di konversi. Rata-rata pembiayaan turun, jadi butuh lebih banyak unit.</b></div>
+</div>
+<div class="detail g26d" style="--c:var(--navy);--dt:#f3f6fb">
+<div class="dh"><i>Nasional</i><b>Makassar (Region 15) peringkat 4 dari 18 region</b></div>
+<div class="dc"><small>Pencapaian unit</small><b>562 unit dari target YTD 391 · 143,80%</b></div>
+<div class="dc"><small>Pencapaian nominal</small><b>Rp151,57 M dari target YTD Rp62,53 M · 242,38%</b></div>
+<div class="dc"><small>Nasional</small><b>6.010 unit · Rp1.400 M · 122,81% dari target</b></div>
+</div>
+<p class="src">Sumber: deck Regional Growth Plan 2027 RO Makassar. Realisasi Jan–Nov 2026 dari data KKB Makassar; leads 1 Jan–15 Des 2026 dari laporan YTD Leads BRI KKB; konversi = unit realisasi / realisasi leads. Peringkat nasional dari tabel Target YTD vs Realisasi Disbursement BRI KKB 1 Jan–15 Des 2026 (urutan pencapaian nominal).</p>
+</div></section>
+
 <div class="gap" data-t="PIT STOP" data-c="#2550b0,#4a9e52,#9db8ff"></div>
 
 <!-- PAPAN STRATEGI -->
@@ -497,16 +527,16 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 <div class="gap" style="--gh:160px" data-end="1"></div>
 </main>
 <canvas id="party" aria-hidden="true"></canvas>
-<footer>BRI × BRI Finance · Joint Growth Strategy 2027 · Strictly Confidential · Sumber angka: deck Road to 161 Miliar Ver.1.0, SKB 3 Menteri 2027, IIMS 2027.</footer>
+<footer>BRI × BRI Finance · Joint Growth Strategy 2027 · Strictly Confidential · Sumber angka: deck Road to 161 Miliar Ver.1.0, deck Regional Growth Plan 2027 RO Makassar, SKB 3 Menteri 2027, IIMS 2027.</footer>
 
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const id=x=>x.toLocaleString('id-ID',{maximumFractionDigits:1});
 const box=[
- {n:1,name:'Fast track',c:'#4a9e52',p:33,rp:53.1,ref:654,deb:242,cr:37,avg:219,txt:'Prioritas, LNP & BOD Komersial · putus ≤1 hari'},
- {n:2,name:'Mikro niaga',c:'#2550b0',p:45,rp:72.5,ref:1135,deb:382,cr:34,avg:190,txt:'KMK/KI s.d. Rp3 M · mobil niaga baru'},
- {n:3,name:'Payroll fair',c:'#f37021',p:22,rp:35.4,ref:546,deb:192,cr:35,avg:184,txt:'Pegawai payroll BRI · auto approve'}];
+ {n:1,name:'Fast track',c:'#4a9e52',p:33,rp:53.1,ref:654,deb:242,cr:37,avg:219,txt:'Fast Track VIP · Prioritas, LNP & BOD Komersial · putus ≤1 hari'},
+ {n:2,name:'Mikro niaga',c:'#2550b0',p:45,rp:72.5,ref:1135,deb:382,cr:34,avg:190,txt:'Pipeline naik kelas · Niaga Lancar KMK/KI s.d. Rp3 M'},
+ {n:3,name:'Payroll fair',c:'#f37021',p:22,rp:35.4,ref:546,deb:192,cr:35,avg:184,txt:'Roadshow Payroll · Auto Approve pegawai payroll BRI'}];
 const Q=[24.2,37.0,46.7,53.1],cum=Q.map((v,i)=>Q.slice(0,i+1).reduce((a,b)=>a+b,0));
 
 /* ---------- LAPS ---------- */
